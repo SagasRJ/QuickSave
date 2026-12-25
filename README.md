@@ -30,7 +30,7 @@ Abra a página de [Releases](https://github.com/SagasRJ/QuickSave/releases/lates
 
 ## Atualizações
 
-A partir da versão 5.3.0, o app procura versões novas uma vez por dia. Quando houver uma, aparece um símbolo de download no topo. Você também pode procurar em **Ajustes > Atualizações**. Seus ajustes não são apagados.
+A partir da versão 5.3.0, o app procura versões novas sempre que é aberto. Quando houver uma, aparece um símbolo de download no topo. Você também pode procurar em **Ajustes > Atualizações**. Seus ajustes não são apagados.
 
 A pasta `atualizacao` deste repositório é usada pelo próprio app, também para a lista de jogos grátis. Para instalar pela primeira vez, use a página de Releases.
 
