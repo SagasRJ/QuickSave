@@ -1,0 +1,20 @@
+{
+  "formato": 1,
+  "versao": "5.3.0",
+  "data": "2026-12-25",
+  "mudou": [
+    "Atualização automática: quando sair uma versão nova, aparece um símbolo de download no topo do app.",
+    "Nos Ajustes, a parte **Atualizações** mostra sua versão e tem o botão Procurar atualização."
+  ],
+  "windows": {
+    "base": 1,
+    "arquivo": "Quick_Save_Windows_5.3.0.gz",
+    "tamanho": 1206591,
+    "sha256": "a4dd1d05d6418ae488b8abc5cb242bfd5d96aac7cc3ab88c7a22579666b17618"
+  },
+  "android": {
+    "arquivo": "Quick_Save_Android_5.3.0.apk",
+    "tamanho": 1210559,
+    "sha256": "ffb99de7baefa8c7a99e35bd9efa1e55034b781726b7a3f96044d038ee46e5c1"
+  }
+}
