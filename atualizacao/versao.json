@@ -1,24 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.8.0",
+  "versao": "5.9.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Amazon Luna:** o app agora descobre sozinho os jogos grátis do Prime, com a loja do resgate e a data final.",
-    "**Lista da Steam:** traga a sua lista de desejos de lá, em Ajustes.",
-    "**Cópia dos dados:** passe a lista, os ajustes e as skins do computador para o celular, ou o contrário.",
-    "**Horário sem avisos:** escolha a que horas o app fica quieto.",
-    "**Tamanho da letra:** normal, grande ou maior.",
-    "**No Windows:** teclas para abrir o app de qualquer lugar."
+    "**Lista de desejos pela capa:** passe o mouse na capa de um jogo, na busca ou nos Achados, e clique na bolsinha do canto direito. Ela ganha cor, e o jogo entra direto na lista, sem perguntas.",
+    "O preço e os avisos de cada jogo se escolhem dentro da lista de desejos.",
+    "No celular, a bolsinha fica sempre à vista na capa."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.8.0.gz",
-    "tamanho": 1252770,
-    "sha256": "b674ae97e603d56f97ba85aee0283223e984c562faad2483eb983a3e3c7eb84f"
+    "arquivo": "Quick_Save_Windows_5.9.0.gz",
+    "tamanho": 1253666,
+    "sha256": "1d3aa1d5143ed9fbf492753c9bffcf46d923c7f4583777f529ab80351b994e8f"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.8.0.apk",
+    "arquivo": "Quick_Save_Android_5.9.0.apk",
     "tamanho": 1251843,
-    "sha256": "5fe453450cfb8db00aa2e549c30a3b316572c88383378c1e82842d9c7b46528d"
+    "sha256": "853636324b1996b511744ef0f37a631759fd42b5d958d1958d001017cf8d83ff"
   }
 }
