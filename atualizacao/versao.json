@@ -1,21 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.5.1",
+  "versao": "5.5.2",
   "data": "2026-12-25",
   "mudou": [
-    "**A tela não pula mais para o alto:** ao trocar de versão (como Original e Director's Cut), filtrar plataforma ou juntar jogos, o que você tocou fica no mesmo lugar.",
-    "Enquanto as lojas respondem, a tela fica parada onde você está lendo.",
-    "Ao voltar de um jogo para a lista ou para os Achados, ou ao fechar os Ajustes, você volta para onde estava."
+    "**Atualização a cada abertura:** o app agora procura versão nova sempre que é aberto, no computador e no celular. Voltar do minimizado não conta."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.5.1.gz",
-    "tamanho": 1231901,
-    "sha256": "827f72daa7bdd6a54537b554db54413329bccfc27b27f0878a6017255dcc5fd2"
+    "arquivo": "Quick_Save_Windows_5.5.2.gz",
+    "tamanho": 1232103,
+    "sha256": "54996e6beea32a2821f54968962fc586bf4e92742c3d9ad2c7097e1dbda99212"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.5.1.apk",
+    "arquivo": "Quick_Save_Android_5.5.2.apk",
     "tamanho": 1235397,
-    "sha256": "a279f3ceedccfd9e49f8d251c49ac1f0c71f77aa76d17465f676eff9713c8941"
+    "sha256": "2b6f656d6b626a12e421a20c29ae3a772639b63f5b1edea5566663a9f026014a"
   }
 }
