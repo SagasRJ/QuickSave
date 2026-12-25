@@ -1,19 +1,22 @@
 {
   "formato": 1,
-  "versao": "5.5.3",
+  "versao": "5.6.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Ajustes primeiro:** a engrenagem agora abre direto nos Ajustes. A Aparência fica na aba ao lado."
+    "**Ajustes em três abas:** Ajustes, Plataformas e Aparência. A moeda saiu da tela de busca e foi para os Ajustes.",
+    "**Novos ajustes:** preços do Switch no Brasil ou no mundo todo, quais assinaturas mostrar nos jogos de graça, começar em Buscar ou em Achados, e guardar ou limpar as buscas recentes.",
+    "**No Windows:** iniciar junto com o computador, abrir escondido e ficar perto do relógio ao minimizar ou fechar.",
+    "**No Android:** com o app fechado, conferir a lista de desejos só no Wi-Fi."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.5.3.gz",
-    "tamanho": 1232111,
-    "sha256": "178e06cf40aa4edac80b939afa8fd07203d78258a819674331e39de0a770ebfc"
+    "arquivo": "Quick_Save_Windows_5.6.0.gz",
+    "tamanho": 1235216,
+    "sha256": "09056ccc7a94c8cf576080bb86fe4d13da30988a2dc018a73f5616ae3cf9e8b4"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.5.3.apk",
+    "arquivo": "Quick_Save_Android_5.6.0.apk",
     "tamanho": 1235397,
-    "sha256": "a860d1c062da5f739d7a858bed44169f726cc032b968b4da6dcd072a3e40f1f1"
+    "sha256": "31589bb36a7180385e0401112877e6c4e2e90990c0a3d764e0eece74eef42515"
   }
 }
