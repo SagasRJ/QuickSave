@@ -1,21 +1,20 @@
 {
   "formato": 1,
-  "versao": "5.9.0",
+  "versao": "5.10.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Lista de desejos pela capa:** passe o mouse na capa de um jogo, na busca ou nos Achados, e clique na bolsinha do canto direito. Ela ganha cor, e o jogo entra direto na lista, sem perguntas.",
-    "O preço e os avisos de cada jogo se escolhem dentro da lista de desejos.",
-    "No celular, a bolsinha fica sempre à vista na capa."
+    "**Avisos da lista de desejos:** os ajustes agora ficam em Ajustes, e você escolhe de quanto em quanto tempo conferir os preços, em horas e minutos.",
+    "**Lista da Steam:** a importação agora fica dentro da própria lista de desejos."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.9.0.gz",
-    "tamanho": 1253666,
-    "sha256": "1d3aa1d5143ed9fbf492753c9bffcf46d923c7f4583777f529ab80351b994e8f"
+    "arquivo": "Quick_Save_Windows_5.10.0.gz",
+    "tamanho": 1255141,
+    "sha256": "6cb423393a51e68e19d43453f9249043aa5fc054286d2da58054071fdcd59e3d"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.9.0.apk",
+    "arquivo": "Quick_Save_Android_5.10.0.apk",
     "tamanho": 1251843,
-    "sha256": "853636324b1996b511744ef0f37a631759fd42b5d958d1958d001017cf8d83ff"
+    "sha256": "635173407318fbd1f0529b7b412dfd491fd6fe0b7ae80ff69aae06a67ef6e94a"
   }
 }
