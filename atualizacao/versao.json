@@ -1,21 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.5.0",
+  "versao": "5.5.1",
   "data": "2026-12-25",
   "mudou": [
-    "**Jogos de graça:** quando um jogo está sendo dado agora, o app mostra em qual loja e até quando. O menor preço de compra continua aparecendo.",
-    "Vale para Epic Games, Steam, GOG, itch.io, **PS Plus Essential** e **Amazon Luna**. Quando precisa de assinatura, o app avisa.",
-    "A lista de desejos também avisa quando um jogo dela fica de graça."
+    "**A tela não pula mais para o alto:** ao trocar de versão (como Original e Director's Cut), filtrar plataforma ou juntar jogos, o que você tocou fica no mesmo lugar.",
+    "Enquanto as lojas respondem, a tela fica parada onde você está lendo.",
+    "Ao voltar de um jogo para a lista ou para os Achados, ou ao fechar os Ajustes, você volta para onde estava."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.5.0.gz",
-    "tamanho": 1228350,
-    "sha256": "c75576ae64749a5f64caacb3d3498e6cda02994f15b4e4e50c2b078cbe0df6e7"
+    "arquivo": "Quick_Save_Windows_5.5.1.gz",
+    "tamanho": 1231901,
+    "sha256": "827f72daa7bdd6a54537b554db54413329bccfc27b27f0878a6017255dcc5fd2"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.5.0.apk",
-    "tamanho": 1231241,
-    "sha256": "4417ab5ba457dbf74e3d8b8eb6b313b9dc594a93c11797edec595f83b971feb1"
+    "arquivo": "Quick_Save_Android_5.5.1.apk",
+    "tamanho": 1235397,
+    "sha256": "a279f3ceedccfd9e49f8d251c49ac1f0c71f77aa76d17465f676eff9713c8941"
   }
 }
