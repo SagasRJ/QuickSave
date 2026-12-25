@@ -1,20 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.3.0",
+  "versao": "5.4.0",
   "data": "2026-12-25",
   "mudou": [
-    "Atualização automática: quando sair uma versão nova, aparece um símbolo de download no topo do app.",
-    "Nos Ajustes, a parte **Atualizações** mostra sua versão e tem o botão Procurar atualização."
+    "**Lista de desejos:** toque na bolsinha de um jogo para acompanhar o preço. A lista abre pela bolsinha no topo.",
+    "O app avisa quando o jogo chega ao menor preço da história ou ao valor que você escolher.",
+    "No celular, preços altos agora cabem na tela em todos os layouts."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.3.0.gz",
-    "tamanho": 1206591,
-    "sha256": "a4dd1d05d6418ae488b8abc5cb242bfd5d96aac7cc3ab88c7a22579666b17618"
+    "arquivo": "Quick_Save_Windows_5.4.0.gz",
+    "tamanho": 1221842,
+    "sha256": "8b6c35344120d5abfcdd36fd5a3f4499830f7c61eb89b9b46e22067642fbb36f"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.3.0.apk",
-    "tamanho": 1210559,
-    "sha256": "ffb99de7baefa8c7a99e35bd9efa1e55034b781726b7a3f96044d038ee46e5c1"
+    "arquivo": "Quick_Save_Android_5.4.0.apk",
+    "tamanho": 1227083,
+    "sha256": "f660ee3690ad3d0a83f60111f50385e7f3f9b694d8402ca08dd6833c4201b491"
   }
 }
