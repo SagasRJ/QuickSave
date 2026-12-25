@@ -1,22 +1,24 @@
 {
   "formato": 1,
-  "versao": "5.7.0",
+  "versao": "5.8.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Jogos grátis:** nova parte dentro dos Achados, com tudo o que está sendo dado agora: Epic, Steam, GOG e itch.io, PS Plus Essential, Amazon Luna, e DLCs de graça.",
-    "Dá para abrir o app direto nela, em Ajustes.",
-    "**Plataformas:** cada console tem um desenho próprio e o nome por extenso.",
-    "A engrenagem sempre abre no alto da tela."
+    "**Amazon Luna:** o app agora descobre sozinho os jogos grátis do Prime, com a loja do resgate e a data final.",
+    "**Lista da Steam:** traga a sua lista de desejos de lá, em Ajustes.",
+    "**Cópia dos dados:** passe a lista, os ajustes e as skins do computador para o celular, ou o contrário.",
+    "**Horário sem avisos:** escolha a que horas o app fica quieto.",
+    "**Tamanho da letra:** normal, grande ou maior.",
+    "**No Windows:** teclas para abrir o app de qualquer lugar."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.7.0.gz",
-    "tamanho": 1241134,
-    "sha256": "b79417bb815ba888f8a35791baf9507153799e7b789d02f6d61ee385ee375e53"
+    "arquivo": "Quick_Save_Windows_5.8.0.gz",
+    "tamanho": 1252770,
+    "sha256": "b674ae97e603d56f97ba85aee0283223e984c562faad2483eb983a3e3c7eb84f"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.7.0.apk",
-    "tamanho": 1239493,
-    "sha256": "b9ea264c644ab81fd146bdd70e0137aed8ed6c5302bafa648510f04a54c85f5e"
+    "arquivo": "Quick_Save_Android_5.8.0.apk",
+    "tamanho": 1251843,
+    "sha256": "5fe453450cfb8db00aa2e549c30a3b316572c88383378c1e82842d9c7b46528d"
   }
 }
