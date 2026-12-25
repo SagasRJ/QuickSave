@@ -1,22 +1,22 @@
 {
   "formato": 1,
-  "versao": "5.6.0",
+  "versao": "5.7.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Ajustes em três abas:** Ajustes, Plataformas e Aparência. A moeda saiu da tela de busca e foi para os Ajustes.",
-    "**Novos ajustes:** preços do Switch no Brasil ou no mundo todo, quais assinaturas mostrar nos jogos de graça, começar em Buscar ou em Achados, e guardar ou limpar as buscas recentes.",
-    "**No Windows:** iniciar junto com o computador, abrir escondido e ficar perto do relógio ao minimizar ou fechar.",
-    "**No Android:** com o app fechado, conferir a lista de desejos só no Wi-Fi."
+    "**Jogos grátis:** nova parte dentro dos Achados, com tudo o que está sendo dado agora: Epic, Steam, GOG e itch.io, PS Plus Essential, Amazon Luna, e DLCs de graça.",
+    "Dá para abrir o app direto nela, em Ajustes.",
+    "**Plataformas:** cada console tem um desenho próprio e o nome por extenso.",
+    "A engrenagem sempre abre no alto da tela."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.6.0.gz",
-    "tamanho": 1235216,
-    "sha256": "09056ccc7a94c8cf576080bb86fe4d13da30988a2dc018a73f5616ae3cf9e8b4"
+    "arquivo": "Quick_Save_Windows_5.7.0.gz",
+    "tamanho": 1241134,
+    "sha256": "b79417bb815ba888f8a35791baf9507153799e7b789d02f6d61ee385ee375e53"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.6.0.apk",
-    "tamanho": 1235397,
-    "sha256": "31589bb36a7180385e0401112877e6c4e2e90990c0a3d764e0eece74eef42515"
+    "arquivo": "Quick_Save_Android_5.7.0.apk",
+    "tamanho": 1239493,
+    "sha256": "b9ea264c644ab81fd146bdd70e0137aed8ed6c5302bafa648510f04a54c85f5e"
   }
 }
