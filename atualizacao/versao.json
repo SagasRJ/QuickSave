@@ -1,20 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.10.0",
+  "versao": "5.11.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Avisos da lista de desejos:** os ajustes agora ficam em Ajustes, e você escolhe de quanto em quanto tempo conferir os preços, em horas e minutos.",
-    "**Lista da Steam:** a importação agora fica dentro da própria lista de desejos."
+    "**Lista de desejos:** um X no canto da capa tira o jogo da lista. Se foi sem querer, é só escolher Desfazer."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.10.0.gz",
-    "tamanho": 1255141,
-    "sha256": "6cb423393a51e68e19d43453f9249043aa5fc054286d2da58054071fdcd59e3d"
+    "arquivo": "Quick_Save_Windows_5.11.0.gz",
+    "tamanho": 1256240,
+    "sha256": "0e976776e7a783186ed3eb215cad330d013fefc8e52f259eacc99ea531be84bb"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.10.0.apk",
+    "arquivo": "Quick_Save_Android_5.11.0.apk",
     "tamanho": 1251843,
-    "sha256": "635173407318fbd1f0529b7b412dfd491fd6fe0b7ae80ff69aae06a67ef6e94a"
+    "sha256": "bfb9ff26095848665ef0745f8f47257d4f992b2e4cf1de8ca8752de978e456fb"
   }
 }
