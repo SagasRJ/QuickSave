@@ -1,19 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.11.0",
+  "versao": "5.12.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Lista de desejos:** um X no canto da capa tira o jogo da lista. Se foi sem querer, é só escolher Desfazer."
+    "**Bordas:** ao passar o mouse na capa de um jogo, a borda acende na cor da paleta escolhida, nos cartões, nas sugestões da busca, na lista ao lado e na lista de desejos."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.11.0.gz",
-    "tamanho": 1256240,
-    "sha256": "0e976776e7a783186ed3eb215cad330d013fefc8e52f259eacc99ea531be84bb"
+    "arquivo": "Quick_Save_Windows_5.12.0.gz",
+    "tamanho": 1256492,
+    "sha256": "fa6d5359b5fc67132e560a32a0dbafb01b4edb32fb1b152176b6736f38414b12"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.11.0.apk",
+    "arquivo": "Quick_Save_Android_5.12.0.apk",
     "tamanho": 1251843,
-    "sha256": "bfb9ff26095848665ef0745f8f47257d4f992b2e4cf1de8ca8752de978e456fb"
+    "sha256": "eb41c921be9a395ae235957b241a14820ffaec5767f5e4258d2ce13fe9d6115b"
   }
 }
