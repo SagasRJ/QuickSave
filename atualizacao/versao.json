@@ -1,19 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.5.2",
+  "versao": "5.5.3",
   "data": "2026-12-25",
   "mudou": [
-    "**Atualização a cada abertura:** o app agora procura versão nova sempre que é aberto, no computador e no celular. Voltar do minimizado não conta."
+    "**Ajustes primeiro:** a engrenagem agora abre direto nos Ajustes. A Aparência fica na aba ao lado."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.5.2.gz",
-    "tamanho": 1232103,
-    "sha256": "54996e6beea32a2821f54968962fc586bf4e92742c3d9ad2c7097e1dbda99212"
+    "arquivo": "Quick_Save_Windows_5.5.3.gz",
+    "tamanho": 1232111,
+    "sha256": "178e06cf40aa4edac80b939afa8fd07203d78258a819674331e39de0a770ebfc"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.5.2.apk",
+    "arquivo": "Quick_Save_Android_5.5.3.apk",
     "tamanho": 1235397,
-    "sha256": "2b6f656d6b626a12e421a20c29ae3a772639b63f5b1edea5566663a9f026014a"
+    "sha256": "a860d1c062da5f739d7a858bed44169f726cc032b968b4da6dcd072a3e40f1f1"
   }
 }
