@@ -1,15 +1,61 @@
 {
-  "formato": 1,
-  "conferido": "2026-12-25",
-  "itens": [
-    { "nome": "Arcadia Fallen", "loja": "Amazon Luna", "assina": "Amazon Prime", "ate": "2026-12-28", "url": "https://luna.amazon.com.br/claims/home" },
-    { "nome": "Bloodshed", "loja": "Amazon Luna", "assina": "Amazon Prime", "onde": "Epic Games", "ate": "2027-01-06", "url": "https://luna.amazon.com.br/claims/home" },
-    { "nome": "Warhammer 40,000: Space Marine - Master Crafted Edition", "loja": "Amazon Luna", "assina": "Amazon Prime", "onde": "Epic Games", "ate": "2027-01-06", "url": "https://luna.amazon.com.br/claims/home" },
-    { "nome": "WarBreeds", "loja": "Amazon Luna", "assina": "Amazon Prime", "onde": "GOG", "ate": "2027-01-08", "url": "https://luna.amazon.com.br/claims/home" },
-    { "nome": "ABRISS - build to destroy", "loja": "Amazon Luna", "assina": "Amazon Prime", "onde": "Epic Games", "ate": "2027-01-13", "url": "https://luna.amazon.com.br/claims/home" },
-    { "nome": "The Coma 2B: Catacomb", "loja": "Amazon Luna", "assina": "Amazon Prime", "onde": "Epic Games", "ate": "2027-01-20", "url": "https://luna.amazon.com.br/claims/home" },
-    { "nome": "Unrailed!", "loja": "Amazon Luna", "assina": "Amazon Prime", "onde": "Epic Games", "de": "2026-12-22", "some": "2027-01-15", "url": "https://luna.amazon.com.br/claims/home" },
-    { "nome": "Construction Simulator 3", "loja": "Amazon Luna", "assina": "Amazon Prime", "onde": "GOG", "de": "2026-12-30", "some": "2027-01-15", "url": "https://luna.amazon.com.br/claims/home" },
-    { "nome": "Rulebound", "loja": "itch.io", "ate": "2026-12-31T17:00:00Z", "url": "https://itch.io/search?q=Rulebound" }
-  ]
+ "formato": 1,
+ "itens": [
+  {
+   "nome": "Unrailed!",
+   "loja": "Amazon Luna",
+   "assina": "Amazon Prime",
+   "onde": "Epic Games",
+   "ate": "2027-01-25",
+   "url": "https://luna.amazon.com.br/claims/home"
+  },
+  {
+   "nome": "The Coma 2B: Catacomb",
+   "loja": "Amazon Luna",
+   "assina": "Amazon Prime",
+   "onde": "Epic Games",
+   "ate": "2027-01-20",
+   "url": "https://luna.amazon.com.br/claims/home"
+  },
+  {
+   "nome": "ABRISS - build to destroy",
+   "loja": "Amazon Luna",
+   "assina": "Amazon Prime",
+   "onde": "Epic Games",
+   "ate": "2027-01-13",
+   "url": "https://luna.amazon.com.br/claims/home"
+  },
+  {
+   "nome": "WarBreeds",
+   "loja": "Amazon Luna",
+   "assina": "Amazon Prime",
+   "onde": "GOG",
+   "ate": "2027-01-08",
+   "url": "https://luna.amazon.com.br/claims/home"
+  },
+  {
+   "nome": "Warhammer 40,000: Space Marine - Master Crafted Edition",
+   "loja": "Amazon Luna",
+   "assina": "Amazon Prime",
+   "onde": "Epic Games",
+   "ate": "2027-01-06",
+   "url": "https://luna.amazon.com.br/claims/home"
+  },
+  {
+   "nome": "Bloodshed",
+   "loja": "Amazon Luna",
+   "assina": "Amazon Prime",
+   "onde": "Epic Games",
+   "ate": "2027-01-06",
+   "url": "https://luna.amazon.com.br/claims/home"
+  },
+  {
+   "nome": "Arcadia Fallen",
+   "loja": "Amazon Luna",
+   "assina": "Amazon Prime",
+   "onde": "",
+   "ate": "2026-12-28",
+   "url": "https://luna.amazon.com.br/claims/home"
+  }
+ ]
 }

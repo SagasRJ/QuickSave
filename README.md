@@ -5,9 +5,11 @@ O Quick Save compara preços de jogos para PC, PlayStation, Nintendo Switch e Xb
 - **Buscar:** preços em reais ou em outra moeda, com as versões e edições de cada jogo separadas.
 - **Achados:** jogos no menor preço da história, perto dele ou com desconto muito alto.
 - **Histórico:** gráfico de como o preço mudou em cada plataforma.
-- **Jogos grátis:** uma parte dos Achados reúne o que está sendo dado agora na Epic Games, Steam, GOG e itch.io, e o que está incluído na PS Plus Essential e no Amazon Luna.
+- **Jogos grátis:** uma parte dos Achados reúne o que está sendo dado agora na Epic Games, Steam e GOG, e o que está incluído na PS Plus Essential e no Amazon Luna.
 - **Jogos de graça:** o app mostra quando um jogo está sendo dado na Epic Games e em outras lojas, ou incluído na PS Plus Essential e no Amazon Luna, sem esconder o preço de compra.
 - **Lista de desejos:** você escolhe os jogos e o app avisa quando um deles chega ao menor preço da história ou ao valor que você definiu.
+- **Lista da Steam:** dá para trazer a lista de desejos de um perfil público da Steam, sem senha.
+- **Cópia dos dados:** um arquivo leva a lista, os ajustes e as skins de um aparelho para outro.
 - **Aparência:** 15 layouts e várias paletas de cores.
 
 O app é gratuito, está em português e não pede cadastro. Seus ajustes ficam guardados só no seu aparelho.
