@@ -5,6 +5,7 @@ O Quick Save compara preços de jogos para PC, PlayStation, Nintendo Switch e Xb
 - **Buscar:** preços em reais ou em outra moeda, com as versões e edições de cada jogo separadas.
 - **Achados:** jogos no menor preço da história, perto dele ou com desconto muito alto.
 - **Histórico:** gráfico de como o preço mudou em cada plataforma.
+- **Jogos de graça:** o app mostra quando um jogo está sendo dado na Epic Games e em outras lojas, ou incluído na PS Plus Essential e no Amazon Luna, sem esconder o preço de compra.
 - **Lista de desejos:** você escolhe os jogos e o app avisa quando um deles chega ao menor preço da história ou ao valor que você definiu.
 - **Aparência:** 15 layouts e várias paletas de cores.
 
@@ -31,7 +32,7 @@ Abra a página de [Releases](https://github.com/SagasRJ/QuickSave/releases/lates
 
 A partir da versão 5.3.0, o app procura versões novas uma vez por dia. Quando houver uma, aparece um símbolo de download no topo. Você também pode procurar em **Ajustes > Atualizações**. Seus ajustes não são apagados.
 
-A pasta `atualizacao` deste repositório é usada pelo próprio app. Para instalar pela primeira vez, use a página de Releases.
+A pasta `atualizacao` deste repositório é usada pelo próprio app, também para a lista de jogos grátis. Para instalar pela primeira vez, use a página de Releases.
 
 ## Sobre os preços
 
