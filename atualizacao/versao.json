@@ -1,19 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.12.0",
+  "versao": "5.13.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Bordas:** ao passar o mouse na capa de um jogo, a borda acende na cor da paleta escolhida, nos cartões, nas sugestões da busca, na lista ao lado e na lista de desejos."
+    "**Avaliações dos jogadores:** a página do jogo mostra a nota da Steam, da PlayStation Store e da loja do Xbox, cada uma junto da sua plataforma.",
+    "**Quanto costuma durar:** uma estimativa pelo tempo de quem jogou na Steam, com botão para ver no HowLongToBeat.",
+    "A Nintendo não publica nota de jogadores, por isso o Switch não mostra nenhuma."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.12.0.gz",
-    "tamanho": 1256492,
-    "sha256": "fa6d5359b5fc67132e560a32a0dbafb01b4edb32fb1b152176b6736f38414b12"
+    "arquivo": "Quick_Save_Windows_5.13.0.gz",
+    "tamanho": 1261659,
+    "sha256": "2236425fa34720ced9b96d3b2d07f36e6f7ae0b4509df78586f2b11ac3c880cf"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.12.0.apk",
-    "tamanho": 1251843,
-    "sha256": "eb41c921be9a395ae235957b241a14820ffaec5767f5e4258d2ce13fe9d6115b"
+    "arquivo": "Quick_Save_Android_5.13.0.apk",
+    "tamanho": 1256000,
+    "sha256": "336dede2c50dc9517d0b91fe8cf52635e9b0068bf8596b0ff2173584310be40c"
   }
 }
