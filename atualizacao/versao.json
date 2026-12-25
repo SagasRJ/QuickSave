@@ -1,21 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.4.0",
+  "versao": "5.5.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Lista de desejos:** toque na bolsinha de um jogo para acompanhar o preço. A lista abre pela bolsinha no topo.",
-    "O app avisa quando o jogo chega ao menor preço da história ou ao valor que você escolher.",
-    "No celular, preços altos agora cabem na tela em todos os layouts."
+    "**Jogos de graça:** quando um jogo está sendo dado agora, o app mostra em qual loja e até quando. O menor preço de compra continua aparecendo.",
+    "Vale para Epic Games, Steam, GOG, itch.io, **PS Plus Essential** e **Amazon Luna**. Quando precisa de assinatura, o app avisa.",
+    "A lista de desejos também avisa quando um jogo dela fica de graça."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.4.0.gz",
-    "tamanho": 1221842,
-    "sha256": "8b6c35344120d5abfcdd36fd5a3f4499830f7c61eb89b9b46e22067642fbb36f"
+    "arquivo": "Quick_Save_Windows_5.5.0.gz",
+    "tamanho": 1228350,
+    "sha256": "c75576ae64749a5f64caacb3d3498e6cda02994f15b4e4e50c2b078cbe0df6e7"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.4.0.apk",
-    "tamanho": 1227083,
-    "sha256": "f660ee3690ad3d0a83f60111f50385e7f3f9b694d8402ca08dd6833c4201b491"
+    "arquivo": "Quick_Save_Android_5.5.0.apk",
+    "tamanho": 1231241,
+    "sha256": "4417ab5ba457dbf74e3d8b8eb6b313b9dc594a93c11797edec595f83b971feb1"
   }
 }
