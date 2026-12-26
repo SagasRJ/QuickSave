@@ -1,21 +1,20 @@
 {
   "formato": 1,
-  "versao": "5.14.0",
+  "versao": "5.15.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Tempo para zerar:** a página do jogo mostra quantas horas leva a história, com extras e 100%, com dados do IGDB.com.",
-    "Sem relatos suficientes, continua aparecendo a estimativa da Steam.",
-    "**Mais leve:** a nota da loja do Xbox agora é lida sem abrir uma página escondida, gastando bem menos memória e internet."
+    "**Jogos grátis no topo:** agora são três partes, Buscar, Achados e Jogos grátis. Os Achados ficaram só com as promoções.",
+    "**Player's Vault (Windows):** ao tocar em um jogo lá, o Quick Save abre já buscando o preço dele."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.14.0.gz",
-    "tamanho": 1265938,
-    "sha256": "0b28e880e836543eb180a6b358e3dd498d22d0c2f7f22ca20ab5019b850f5f01"
+    "arquivo": "Quick_Save_Windows_5.15.0.gz",
+    "tamanho": 1267544,
+    "sha256": "ec0c26728379ba47724fcdfd873f59966f1a093749d36b6be2453d8a1fa6cc93"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.14.0.apk",
+    "arquivo": "Quick_Save_Android_5.15.0.apk",
     "tamanho": 1260157,
-    "sha256": "a361b6ad46bd089cf73efb2fb017c091cd34c162b0d36dee89020958dc785f87"
+    "sha256": "258e2d28187277f91f125944371a3ad3606d742c1ed106d681aa215194a84117"
   }
 }
