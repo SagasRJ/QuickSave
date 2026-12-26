@@ -5,7 +5,7 @@ O Quick Save compara preços de jogos para PC, PlayStation, Nintendo Switch e Xb
 - **Buscar:** preços em reais ou em outra moeda, com as versões e edições de cada jogo separadas.
 - **Achados:** jogos no menor preço da história, perto dele ou com desconto muito alto.
 - **Histórico:** gráfico de como o preço mudou em cada plataforma.
-- **Jogos grátis:** uma parte dos Achados reúne o que está sendo dado agora na Epic Games, Steam e GOG, e o que está incluído na PS Plus Essential e no Amazon Luna.
+- **Jogos grátis:** uma aba só para eles reúne o que está sendo dado agora na Epic Games, Steam e GOG, e o que está incluído na PS Plus Essential e no Amazon Luna.
 - **Jogos de graça:** o app mostra quando um jogo está sendo dado na Epic Games e em outras lojas, ou incluído na PS Plus Essential e no Amazon Luna, sem esconder o preço de compra.
 - **Avaliações dos jogadores:** a nota da Steam, da PlayStation Store e da loja do Xbox, cada uma junto da sua plataforma.
 - **Tempo para zerar:** história, com extras e 100%, com dados do [IGDB.com](https://www.igdb.com). Com poucos relatos, também uma estimativa pelo tempo de quem jogou na Steam.
@@ -22,16 +22,19 @@ Abra a página de [Releases](https://github.com/SagasRJ/QuickSave/releases/lates
 
 ### Windows 10 ou 11 (64 bits)
 
-1. Baixe o **Quick_Save_Windows.zip**.
-2. Clique nele com o botão direito e escolha **Extrair tudo**.
-3. Abra o instalador que estava dentro.
-4. Se o Windows avisar que não conhece o programa, clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o app não tem assinatura paga.
+1. Baixe o **[Instalar_Quick_Save_Windows.exe](https://github.com/SagasRJ/QuickSave/releases/latest/download/Instalar_Quick_Save_Windows.exe)** e abra.
+2. O Quick Save se instala sozinho e já abre no final.
+3. Se o Windows avisar que não conhece o programa, clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o app não tem assinatura paga.
 
 ### Android 8 ou mais novo
 
 1. Baixe o **Quick_Save.apk** no celular e toque nele.
 2. Permita instalar apps dessa fonte, se o Android pedir.
 3. Se o Play Protect avisar que não conhece o app, escolha instalar mesmo assim. O aviso aparece porque ele não está na Play Store.
+
+## Para outros programas (Windows)
+
+O endereço `quicksave://buscar?jogo=NOME` abre o Quick Save já buscando o jogo. O nome vai codificado com `encodeURIComponent` e tem até 120 caracteres.
 
 ## Atualizações
 
