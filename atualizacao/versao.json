@@ -1,23 +1,22 @@
 {
   "formato": 1,
-  "versao": "5.17.3",
+  "versao": "5.18.0",
   "data": "2026-12-26",
   "mudou": [
-    "**Nomes dos jogos:** o app agora entende quando a loja escreve o aparelho depois do nome, como \"(Xbox One e Xbox Series X|S)\", e não mistura mais jogos de nomes parecidos.",
-    "**Grátis de verdade:** loja sem preço cadastrado não aparece mais como \"Grátis\", e key com valor de enfeite fica de fora. Jogo que não saiu no seu aparelho não mostra key.",
-    "**Fora de venda:** só com prova, em cada aparelho.",
-    "**Dados guardados:** preços anotados do mesmo jogo com dois nomes foram juntados, sem apagar nada que você escolheu.",
-    "**Topo no celular:** os botões se ajustam sozinhos e não encostam mais."
+    "**Busca:** os jogos aparecem primeiro, começando pelos mais conhecidos. DLCs vêm depois, e assinaturas e créditos ficam no fim.",
+    "**Siglas:** ao digitar uma sigla, o app procura também pelo nome inteiro, e acha jogos que a Steam não mostrava.",
+    "**Original e versão nova:** se a loja oficial só vende a versão nova, ela aparece na frente, e a original avisa que só existe em key. Se as duas estão à venda, cada uma mostra o seu preço.",
+    "**Keys:** a key de outra versão não entra mais no preço do jogo original."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.17.3.gz",
-    "tamanho": 1290582,
-    "sha256": "92b95ac59d414ef56715e348fc84a5820cc2614fa9c208fff8de29f8981a5c83"
+    "arquivo": "Quick_Save_Windows_5.18.0.gz",
+    "tamanho": 1294416,
+    "sha256": "8ae458c6b604101a746bc7d6bc6339ef0884575a961c410b4b7f2dd5795d86dc"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.17.3.apk",
-    "tamanho": 1276665,
-    "sha256": "1be76993f03a1227bc7109c4bd69cd8e917c20f49d70191000795e5b0fbc14a1"
+    "arquivo": "Quick_Save_Android_5.18.0.apk",
+    "tamanho": 1280761,
+    "sha256": "d57ac5ae324acfd57d19ec2961a12123528128c63a3a1c854d059b56f5932c94"
   }
 }
