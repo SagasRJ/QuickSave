@@ -1,19 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.17.1",
+  "versao": "5.17.2",
   "data": "2026-12-26",
   "mudou": [
-    "**Voltar ao padrão:** em Add-ons, um botão apaga de uma vez as lojas e as chaves que você colocou, com confirmação e com Desfazer. Também dá para apagar uma chave de cada vez."
+    "**GTA 6 e siglas:** o preço oficial na PlayStation e no Xbox agora aparece. O app entende que a sigla e o nome completo são o mesmo jogo (GTA, RDR, NFS e outras).",
+    "**Ainda não lançado:** o aviso agora vale por aparelho, para jogos que já saíram num console mas não no PC.",
+    "**Fora de venda:** só aparece quando há confirmação. Se o app não achar o jogo, ele diz que não achou."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.17.1.gz",
-    "tamanho": 1286131,
-    "sha256": "3f0b9955477e263a6e6cb1c59809b881b3922034048e17aba5b75cbec7478b5f"
+    "arquivo": "Quick_Save_Windows_5.17.2.gz",
+    "tamanho": 1286944,
+    "sha256": "4228d1dd06502541c2f0579e9b6dd129d30944363a6dfa305d8560f1daea3a69"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.17.1.apk",
-    "tamanho": 1272569,
-    "sha256": "7e3f1cd4d32fa2b800db3cc788219598943597ed33f0ff0c95a5d0af36287333"
+    "arquivo": "Quick_Save_Android_5.17.2.apk",
+    "tamanho": 1276665,
+    "sha256": "2eb6820c29ecfa601422dc657132eaa4a1d7e9efc37d9357fcf77a3dda28c53f"
   }
 }
