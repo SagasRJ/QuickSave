@@ -12,7 +12,7 @@ O Quick Save compara preços de jogos para PC, PlayStation, Nintendo Switch e Xb
 - **Lista de desejos:** você escolhe os jogos e o app avisa quando um deles chega ao menor preço da história ou ao valor que você definiu.
 - **Lista da Steam:** dá para trazer a lista de desejos de um perfil público da Steam, sem senha.
 - **Cópia dos dados:** um arquivo leva a lista, os ajustes e as skins de um aparelho para outro.
-- **Add-ons:** a Nuuvem entra com um toque, e dá para adicionar outras lojas colando o endereço da busca delas, testar e compartilhar por um código. O app só lê a página pública da loja: não roda código de terceiros nem usa os seus logins.
+- **Add-ons:** a Nuuvem entra com um toque, e dá para adicionar outras lojas colando o endereço da busca delas, testar e compartilhar por um código. O app só lê a página pública da loja: não roda código de terceiros nem usa os seus logins. Um botão apaga tudo e volta ao padrão.
 - **Aparência:** 15 layouts e várias paletas de cores.
 
 O app é gratuito, está em português e não pede cadastro. Seus ajustes ficam guardados só no seu aparelho.
