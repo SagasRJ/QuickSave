@@ -1,21 +1,22 @@
 {
   "formato": 1,
-  "versao": "5.16.0",
+  "versao": "5.17.0",
   "data": "2026-12-26",
   "mudou": [
-    "**Ajustes mais organizados:** cada assunto fica na sua caixa, e a versão instalada e as atualizações aparecem logo no começo. Vale para todos os layouts.",
-    "**Add-ons:** uma aba nova para adicionar as lojas que você quiser, testar na hora e compartilhar com outras pessoas.",
-    "**Topo alinhado:** o texto \"Jogos grátis\" ficou na mesma altura das outras abas."
+    "**Aviso ao abrir:** quando houver versão nova, a janela de atualizar aparece sozinha.",
+    "**Voltar em todas as telas:** o botão \"← Voltar\" fica sempre no mesmo lugar e leva à tela anterior. O botão voltar do celular e o botão lateral do mouse fazem o mesmo.",
+    "**Achados:** filtro de até R$ 10 e uma barra para escolher o desconto mínimo.",
+    "**Add-ons mais claros:** explicações novas em cada parte e a Nuuvem pronta para adicionar com um toque."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.16.0.gz",
-    "tamanho": 1280960,
-    "sha256": "f8449ce309f9d46e33b74aad8454168d7d79ae8a4fc2a9c00ab48769063bad82"
+    "arquivo": "Quick_Save_Windows_5.17.0.gz",
+    "tamanho": 1285019,
+    "sha256": "92a4a99ee37e574a3faa729af2e0bb7bc0ef56a22056e3db7700f73ed260b1fe"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.16.0.apk",
-    "tamanho": 1268411,
-    "sha256": "aad11a69ecbdec75e6fde3846a8a97d6ff60a312308f3ce2951ece77142176bc"
+    "arquivo": "Quick_Save_Android_5.17.0.apk",
+    "tamanho": 1272569,
+    "sha256": "98ab691a3e06b5e18fcc10240077c7c83e08b2febba371f5ca87495335fce078"
   }
 }
