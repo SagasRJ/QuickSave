@@ -1,19 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.15.1",
+  "versao": "5.16.0",
   "data": "2026-12-26",
   "mudou": [
-    "**Achados mais claros:** o ícone, o nome da plataforma e o preço ficam sempre na mesma linha, e \"recorde\" vem logo abaixo do nome."
+    "**Ajustes mais organizados:** cada assunto fica na sua caixa, e a versão instalada e as atualizações aparecem logo no começo. Vale para todos os layouts.",
+    "**Add-ons:** uma aba nova para adicionar as lojas que você quiser, testar na hora e compartilhar com outras pessoas.",
+    "**Topo alinhado:** o texto \"Jogos grátis\" ficou na mesma altura das outras abas."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.15.1.gz",
-    "tamanho": 1267804,
-    "sha256": "97ed5cfb2781e1e1ecd0cebc63d9df129ba0740c5185852a9a22c1376e3deac8"
+    "arquivo": "Quick_Save_Windows_5.16.0.gz",
+    "tamanho": 1280960,
+    "sha256": "f8449ce309f9d46e33b74aad8454168d7d79ae8a4fc2a9c00ab48769063bad82"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.15.1.apk",
-    "tamanho": 1260157,
-    "sha256": "3e3fff5fc717dc13545dacf6e2dd285fb779a60c17796a650c5dd17fad777ef7"
+    "arquivo": "Quick_Save_Android_5.16.0.apk",
+    "tamanho": 1268411,
+    "sha256": "aad11a69ecbdec75e6fde3846a8a97d6ff60a312308f3ce2951ece77142176bc"
   }
 }
