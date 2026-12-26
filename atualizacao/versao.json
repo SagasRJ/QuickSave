@@ -1,20 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.15.0",
-  "data": "2026-12-25",
+  "versao": "5.15.1",
+  "data": "2026-12-26",
   "mudou": [
-    "**Jogos grátis no topo:** agora são três partes, Buscar, Achados e Jogos grátis. Os Achados ficaram só com as promoções.",
-    "**Player's Vault (Windows):** ao tocar em um jogo lá, o Quick Save abre já buscando o preço dele."
+    "**Achados mais claros:** o ícone, o nome da plataforma e o preço ficam sempre na mesma linha, e \"recorde\" vem logo abaixo do nome."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.15.0.gz",
-    "tamanho": 1267544,
-    "sha256": "ec0c26728379ba47724fcdfd873f59966f1a093749d36b6be2453d8a1fa6cc93"
+    "arquivo": "Quick_Save_Windows_5.15.1.gz",
+    "tamanho": 1267804,
+    "sha256": "97ed5cfb2781e1e1ecd0cebc63d9df129ba0740c5185852a9a22c1376e3deac8"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.15.0.apk",
+    "arquivo": "Quick_Save_Android_5.15.1.apk",
     "tamanho": 1260157,
-    "sha256": "258e2d28187277f91f125944371a3ad3606d742c1ed106d681aa215194a84117"
+    "sha256": "3e3fff5fc717dc13545dacf6e2dd285fb779a60c17796a650c5dd17fad777ef7"
   }
 }
