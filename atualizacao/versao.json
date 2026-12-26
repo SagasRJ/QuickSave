@@ -1,21 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.13.0",
+  "versao": "5.14.0",
   "data": "2026-12-25",
   "mudou": [
-    "**Avaliações dos jogadores:** a página do jogo mostra a nota da Steam, da PlayStation Store e da loja do Xbox, cada uma junto da sua plataforma.",
-    "**Quanto costuma durar:** uma estimativa pelo tempo de quem jogou na Steam, com botão para ver no HowLongToBeat.",
-    "A Nintendo não publica nota de jogadores, por isso o Switch não mostra nenhuma."
+    "**Tempo para zerar:** a página do jogo mostra quantas horas leva a história, com extras e 100%, com dados do IGDB.com.",
+    "Sem relatos suficientes, continua aparecendo a estimativa da Steam.",
+    "**Mais leve:** a nota da loja do Xbox agora é lida sem abrir uma página escondida, gastando bem menos memória e internet."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.13.0.gz",
-    "tamanho": 1261659,
-    "sha256": "2236425fa34720ced9b96d3b2d07f36e6f7ae0b4509df78586f2b11ac3c880cf"
+    "arquivo": "Quick_Save_Windows_5.14.0.gz",
+    "tamanho": 1265938,
+    "sha256": "0b28e880e836543eb180a6b358e3dd498d22d0c2f7f22ca20ab5019b850f5f01"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.13.0.apk",
-    "tamanho": 1256000,
-    "sha256": "336dede2c50dc9517d0b91fe8cf52635e9b0068bf8596b0ff2173584310be40c"
+    "arquivo": "Quick_Save_Android_5.14.0.apk",
+    "tamanho": 1260157,
+    "sha256": "a361b6ad46bd089cf73efb2fb017c091cd34c162b0d36dee89020958dc785f87"
   }
 }
