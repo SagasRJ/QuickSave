@@ -1,21 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.17.2",
+  "versao": "5.17.3",
   "data": "2026-12-26",
   "mudou": [
-    "**GTA 6 e siglas:** o preço oficial na PlayStation e no Xbox agora aparece. O app entende que a sigla e o nome completo são o mesmo jogo (GTA, RDR, NFS e outras).",
-    "**Ainda não lançado:** o aviso agora vale por aparelho, para jogos que já saíram num console mas não no PC.",
-    "**Fora de venda:** só aparece quando há confirmação. Se o app não achar o jogo, ele diz que não achou."
+    "**Nomes dos jogos:** o app agora entende quando a loja escreve o aparelho depois do nome, como \"(Xbox One e Xbox Series X|S)\", e não mistura mais jogos de nomes parecidos.",
+    "**Grátis de verdade:** loja sem preço cadastrado não aparece mais como \"Grátis\", e key com valor de enfeite fica de fora. Jogo que não saiu no seu aparelho não mostra key.",
+    "**Fora de venda:** só com prova, em cada aparelho.",
+    "**Dados guardados:** preços anotados do mesmo jogo com dois nomes foram juntados, sem apagar nada que você escolheu.",
+    "**Topo no celular:** os botões se ajustam sozinhos e não encostam mais."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.17.2.gz",
-    "tamanho": 1286944,
-    "sha256": "4228d1dd06502541c2f0579e9b6dd129d30944363a6dfa305d8560f1daea3a69"
+    "arquivo": "Quick_Save_Windows_5.17.3.gz",
+    "tamanho": 1290582,
+    "sha256": "92b95ac59d414ef56715e348fc84a5820cc2614fa9c208fff8de29f8981a5c83"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.17.2.apk",
+    "arquivo": "Quick_Save_Android_5.17.3.apk",
     "tamanho": 1276665,
-    "sha256": "2eb6820c29ecfa601422dc657132eaa4a1d7e9efc37d9357fcf77a3dda28c53f"
+    "sha256": "1be76993f03a1227bc7109c4bd69cd8e917c20f49d70191000795e5b0fbc14a1"
   }
 }
