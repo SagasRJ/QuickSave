@@ -1,22 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.17.0",
+  "versao": "5.17.1",
   "data": "2026-12-26",
   "mudou": [
-    "**Aviso ao abrir:** quando houver versão nova, a janela de atualizar aparece sozinha.",
-    "**Voltar em todas as telas:** o botão \"← Voltar\" fica sempre no mesmo lugar e leva à tela anterior. O botão voltar do celular e o botão lateral do mouse fazem o mesmo.",
-    "**Achados:** filtro de até R$ 10 e uma barra para escolher o desconto mínimo.",
-    "**Add-ons mais claros:** explicações novas em cada parte e a Nuuvem pronta para adicionar com um toque."
+    "**Voltar ao padrão:** em Add-ons, um botão apaga de uma vez as lojas e as chaves que você colocou, com confirmação e com Desfazer. Também dá para apagar uma chave de cada vez."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.17.0.gz",
-    "tamanho": 1285019,
-    "sha256": "92a4a99ee37e574a3faa729af2e0bb7bc0ef56a22056e3db7700f73ed260b1fe"
+    "arquivo": "Quick_Save_Windows_5.17.1.gz",
+    "tamanho": 1286131,
+    "sha256": "3f0b9955477e263a6e6cb1c59809b881b3922034048e17aba5b75cbec7478b5f"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.17.0.apk",
+    "arquivo": "Quick_Save_Android_5.17.1.apk",
     "tamanho": 1272569,
-    "sha256": "98ab691a3e06b5e18fcc10240077c7c83e08b2febba371f5ca87495335fce078"
+    "sha256": "7e3f1cd4d32fa2b800db3cc788219598943597ed33f0ff0c95a5d0af36287333"
   }
 }
