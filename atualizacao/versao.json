@@ -1,19 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.18.6",
+  "versao": "5.18.7",
   "data": "2026-12-27",
   "mudou": [
-    "**Busca mais rápida:** a página do jogo termina de consultar as lojas em cerca de metade do tempo, com os mesmos preços."
+    "**Mercado cinza mais rápido:** os preços das keys aparecem assim que cada loja responde; o histórico completa logo depois."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.18.6.gz",
-    "tamanho": 1319046,
-    "sha256": "2f73f8e8a3bd2c6c6b1f3dbcff4a2001958398e0504128562b2f5a682ee89652"
+    "arquivo": "Quick_Save_Windows_5.18.7.gz",
+    "tamanho": 1319562,
+    "sha256": "204f8e455bb6534ebe3fb3ca8da5813839dd8fb6613ff2e83716d428c531fa2f"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.18.6.apk",
-    "tamanho": 1289215,
-    "sha256": "92073ce23b36d86b32fb13bffc810ff0a4871188c65d3b7951a863d24dda76de"
+    "arquivo": "Quick_Save_Android_5.18.7.apk",
+    "tamanho": 1293311,
+    "sha256": "f053c92a9b12adba02af5e63db449507bfa47690e2f0ba3a292c9df47a673e70"
   }
 }
