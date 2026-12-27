@@ -1,0 +1,12 @@
+{
+ "formato": 1,
+ "jogos": [
+  { "jogo": "Grand Theft Auto V", "key": "atualiza", "velho": ["Legacy"] },
+  { "jogo": "Grand Theft Auto IV", "key": "atualiza", "nova": "Complete Edition" },
+  { "jogo": "Mafia II", "key": "atualiza", "velho": ["Classic"] },
+  { "jogo": "Mafia III", "key": "atualiza" },
+  { "jogo": "Grand Theft Auto III", "key": "antiga" },
+  { "jogo": "Grand Theft Auto: Vice City", "key": "antiga" },
+  { "jogo": "Grand Theft Auto: San Andreas", "key": "antiga" }
+ ]
+}
