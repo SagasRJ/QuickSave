@@ -1,11 +1,24 @@
 {
   "formato": 1,
-  "versao": "5.18.4",
+  "versao": "5.18.5",
   "data": "2026-12-27",
   "mudou": [
-    "**Abas:** Buscar, Achados e Jogos grátis lembram onde você estava, com o jogo aberto e a altura da página.",
-    "**Instant Gaming:** em jogos com duas versões, o preço do PC aparece mais cedo."
+    "**Remakes:** o remake e o original agora são jogos separados, cada um com os próprios preços, mesmo quando têm o mesmo nome.",
+    "**Versões:** o app diz qual é a versão atual e avisa nas anteriores.",
+    "**Coleções:** a aba da coleção aparece em todos os jogos que vêm nela.",
+    "**Ver todas as lojas:** abre logo abaixo da plataforma, e dá para deixar várias abertas.",
+    "**Achados:** a aba abre com menos travadas.",
+    "**DLCs:** saem da lista as que nenhuma loja vende."
   ],
-  "windows": { "base": 1, "arquivo": "Quick_Save_Windows_5.18.4.gz", "tamanho": 1305376, "sha256": "9ee3805f2c2391bb3bd9493cb6b4259ce6641b953463103193674ba880728b6e" },
-  "android": { "arquivo": "Quick_Save_Android_5.18.4.apk", "tamanho": 1281023, "sha256": "f2bf18b3ce798909dd462ce2307227a06afb0ec13a83d4fa7e9fcab308b1e862" }
+  "windows": {
+    "base": 1,
+    "arquivo": "Quick_Save_Windows_5.18.5.gz",
+    "tamanho": 1317424,
+    "sha256": "26ba8cfa25da87cb7cbced2673142c5f770034b624151c9badade19e3b276345"
+  },
+  "android": {
+    "arquivo": "Quick_Save_Android_5.18.5.apk",
+    "tamanho": 1289215,
+    "sha256": "c3910510a2e68abf38913e0a1c1e4d789dcccebace02ae073b15e08f26000185"
+  }
 }
