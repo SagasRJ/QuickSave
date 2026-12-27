@@ -1,21 +1,13 @@
 {
   "formato": 1,
-  "versao": "5.18.1",
-  "data": "2026-12-26",
+  "versao": "5.18.2",
+  "data": "2026-12-27",
   "mudou": [
-    "**Versões do jogo:** a versão básica aparece primeiro, depois as outras versões, depois os bundles e por último as DLCs.",
-    "**Keys:** quando a key nomeia uma versão, o app avisa para confirmar com o vendedor qual versão ela ativa.",
-    "**Achados:** os filtros agora dizem Menor histórico e Perto do menor histórico."
+    "**Uma aba por jogo:** quando uma versão nova toma o lugar da antiga, as duas ficam juntas, e cada plataforma mostra o nome que a loja vende.",
+    "**Keys:** o app diz quando a key é da versão antiga e avisa para confirmar com o vendedor quando não dá para saber.",
+    "**Ordem das abas:** jogo, versões, edições da mais simples à mais completa, DLCs e, por último, pacotes.",
+    "**Achados:** os filtros agora dizem Menor preço histórico e Perto do menor histórico."
   ],
-  "windows": {
-    "base": 1,
-    "arquivo": "Quick_Save_Windows_5.18.1.gz",
-    "tamanho": 1294754,
-    "sha256": "d48ad4cc5955a8c115152442a156e4d5eb7efd5d6dae9873b1795a50d19e9ac4"
-  },
-  "android": {
-    "arquivo": "Quick_Save_Android_5.18.1.apk",
-    "tamanho": 1280761,
-    "sha256": "e2d41caa7db5207106d07fad979bb33a0824209789ac60fc4121c7c49ffceb4d"
-  }
+  "windows": { "base": 1, "arquivo": "Quick_Save_Windows_5.18.2.gz", "tamanho": 1302534, "sha256": "ac9fe2ec283f08bfa0a4106f7b7e46919d0c1218d36bd5283d622568f47c6098" },
+  "android": { "arquivo": "Quick_Save_Android_5.18.2.apk", "tamanho": 1281023, "sha256": "64aa2523848d6fcda77ed7a6ffb619fb379bcff7597b7690f88b6dfeb349eb39" }
 }
