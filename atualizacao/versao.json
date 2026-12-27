@@ -1,24 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.18.5",
+  "versao": "5.18.6",
   "data": "2026-12-27",
   "mudou": [
-    "**Remakes:** o remake e o original agora são jogos separados, cada um com os próprios preços, mesmo quando têm o mesmo nome.",
-    "**Versões:** o app diz qual é a versão atual e avisa nas anteriores.",
-    "**Coleções:** a aba da coleção aparece em todos os jogos que vêm nela.",
-    "**Ver todas as lojas:** abre logo abaixo da plataforma, e dá para deixar várias abertas.",
-    "**Achados:** a aba abre com menos travadas.",
-    "**DLCs:** saem da lista as que nenhuma loja vende."
+    "**Busca mais rápida:** a página do jogo termina de consultar as lojas em cerca de metade do tempo, com os mesmos preços."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.18.5.gz",
-    "tamanho": 1317424,
-    "sha256": "26ba8cfa25da87cb7cbced2673142c5f770034b624151c9badade19e3b276345"
+    "arquivo": "Quick_Save_Windows_5.18.6.gz",
+    "tamanho": 1319046,
+    "sha256": "2f73f8e8a3bd2c6c6b1f3dbcff4a2001958398e0504128562b2f5a682ee89652"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.18.5.apk",
+    "arquivo": "Quick_Save_Android_5.18.6.apk",
     "tamanho": 1289215,
-    "sha256": "c3910510a2e68abf38913e0a1c1e4d789dcccebace02ae073b15e08f26000185"
+    "sha256": "92073ce23b36d86b32fb13bffc810ff0a4871188c65d3b7951a863d24dda76de"
   }
 }
