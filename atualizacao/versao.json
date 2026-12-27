@@ -1,22 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.18.0",
+  "versao": "5.18.1",
   "data": "2026-12-26",
   "mudou": [
-    "**Busca:** os jogos aparecem primeiro, começando pelos mais conhecidos. DLCs vêm depois, e assinaturas e créditos ficam no fim.",
-    "**Siglas:** ao digitar uma sigla, o app procura também pelo nome inteiro, e acha jogos que a Steam não mostrava.",
-    "**Original e versão nova:** se a loja oficial só vende a versão nova, ela aparece na frente, e a original avisa que só existe em key. Se as duas estão à venda, cada uma mostra o seu preço.",
-    "**Keys:** a key de outra versão não entra mais no preço do jogo original."
+    "**Versões do jogo:** a versão básica aparece primeiro, depois as outras versões, depois os bundles e por último as DLCs.",
+    "**Keys:** quando a key nomeia uma versão, o app avisa para confirmar com o vendedor qual versão ela ativa.",
+    "**Achados:** os filtros agora dizem Menor histórico e Perto do menor histórico."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.18.0.gz",
-    "tamanho": 1294416,
-    "sha256": "8ae458c6b604101a746bc7d6bc6339ef0884575a961c410b4b7f2dd5795d86dc"
+    "arquivo": "Quick_Save_Windows_5.18.1.gz",
+    "tamanho": 1294754,
+    "sha256": "d48ad4cc5955a8c115152442a156e4d5eb7efd5d6dae9873b1795a50d19e9ac4"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.18.0.apk",
+    "arquivo": "Quick_Save_Android_5.18.1.apk",
     "tamanho": 1280761,
-    "sha256": "d57ac5ae324acfd57d19ec2961a12123528128c63a3a1c854d059b56f5932c94"
+    "sha256": "e2d41caa7db5207106d07fad979bb33a0824209789ac60fc4121c7c49ffceb4d"
   }
 }
