@@ -1,12 +1,11 @@
 {
   "formato": 1,
-  "versao": "5.18.3",
+  "versao": "5.18.4",
   "data": "2026-12-27",
   "mudou": [
-    "**Lojas:** volta a aparecer o preço da Instant Gaming e de outras lojas em jogos com versão nova, como o GTA V.",
-    "**Versões do jogo:** as DLCs do jogo original e o aviso de PS Plus continuam na aba única.",
-    "**Nomes:** o jogo antigo aparece com o nome por extenso, e assinaturas não entram mais nas DLCs."
+    "**Abas:** Buscar, Achados e Jogos grátis lembram onde você estava, com o jogo aberto e a altura da página.",
+    "**Instant Gaming:** em jogos com duas versões, o preço do PC aparece mais cedo."
   ],
-  "windows": { "base": 1, "arquivo": "Quick_Save_Windows_5.18.3.gz", "tamanho": 1303890, "sha256": "86b41d1cfbcc01b1c989835579ce25272188dd924a66e071c16d5c5301b0b45d" },
-  "android": { "arquivo": "Quick_Save_Android_5.18.3.apk", "tamanho": 1281023, "sha256": "e53e3c67defe603b62c1bcd633c727283a0e12f754d7b819d312a65dd1bcfd27" }
+  "windows": { "base": 1, "arquivo": "Quick_Save_Windows_5.18.4.gz", "tamanho": 1305376, "sha256": "9ee3805f2c2391bb3bd9493cb6b4259ce6641b953463103193674ba880728b6e" },
+  "android": { "arquivo": "Quick_Save_Android_5.18.4.apk", "tamanho": 1281023, "sha256": "f2bf18b3ce798909dd462ce2307227a06afb0ec13a83d4fa7e9fcab308b1e862" }
 }
