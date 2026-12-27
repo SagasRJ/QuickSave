@@ -9,5 +9,5 @@
     "**Achados:** os filtros agora dizem Menor preço histórico e Perto do menor histórico."
   ],
   "windows": { "base": 1, "arquivo": "Quick_Save_Windows_5.18.2.gz", "tamanho": 1302534, "sha256": "ac9fe2ec283f08bfa0a4106f7b7e46919d0c1218d36bd5283d622568f47c6098" },
-  "android": { "arquivo": "Quick_Save_Android_5.18.2.apk", "tamanho": 1281023, "sha256": "64aa2523848d6fcda77ed7a6ffb619fb379bcff7597b7690f88b6dfeb349eb39" }
+  "android": { "arquivo": "Quick_Save_Android_5.18.2.apk", "tamanho": 1281023, "sha256": "d7ca4e4fd49b278d8e332c737861b4fec2a85d9b63ce173f9574c7309d8a4aba" }
 }
