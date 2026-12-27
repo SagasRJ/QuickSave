@@ -1,19 +1,20 @@
 {
   "formato": 1,
-  "versao": "5.18.7",
+  "versao": "5.18.8",
   "data": "2026-12-27",
   "mudou": [
-    "**Mercado cinza mais rápido:** os preços das keys aparecem assim que cada loja responde; o histórico completa logo depois."
+    "**Teste não é jogo completo:** quando a PS Plus Deluxe só libera algumas horas de um jogo, o app diz que é teste e por quanto tempo.",
+    "**Todas as assinaturas do jogo:** PS Plus, Game Pass (com o plano certo, também no PC), EA Play, Ubisoft+ e GTA+."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.18.7.gz",
-    "tamanho": 1319562,
-    "sha256": "204f8e455bb6534ebe3fb3ca8da5813839dd8fb6613ff2e83716d428c531fa2f"
+    "arquivo": "Quick_Save_Windows_5.18.8.gz",
+    "tamanho": 1322814,
+    "sha256": "8c480595edd1dd1844c8d1f98462969e5075f020d7a5c0eaed5cb4440bcee77a"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.18.7.apk",
+    "arquivo": "Quick_Save_Android_5.18.8.apk",
     "tamanho": 1293311,
-    "sha256": "f053c92a9b12adba02af5e63db449507bfa47690e2f0ba3a292c9df47a673e70"
+    "sha256": "325e0a8d8ea76b73f29bad06f5d4ca82e357757f8624d1a3211b363f70c31401"
   }
 }
