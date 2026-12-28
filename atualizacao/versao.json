@@ -1,23 +1,22 @@
 {
   "formato": 1,
-  "versao": "5.20.2",
+  "versao": "5.21.0",
   "data": "2026-12-28",
   "mudou": [
-    "**Botão de atualizar:** no canto direito, na linha das plataformas. Traz de novo os Achados, os jogos grátis, os gift cards ou os preços do jogo aberto.",
-    "**Achados sempre em dia:** a lista se renova sozinha quando você volta à aba depois de meia hora.",
-    "**Recentes:** no celular, as últimas buscas agora têm nome.",
-    "**Sugestão de jogo logo ao abrir:** no celular ela aparece já na primeira tela, sem precisar rolar.",
-    "**Buscas recentes mais enxutas:** uma linha só, com os botões no desenho de cada layout, no celular e no computador."
+    "**Vitrine:** separe jogos, mostre um por um em tela cheia com os preços já carregados e veja o total no fim. Comece em Achados, em Montar uma vitrine.",
+    "**Preço da eShop do Brasil:** alguns jogos de Nintendo Switch, como os Switch 2 Edition, apareciam sem preço no Brasil. Corrigido.",
+    "**Capas inteiras:** a animação da sugestão não corta mais as capas deitadas.",
+    "**Cores mais fáceis de ler:** Terminal e Cyberpunk em paleta clara, Cartaz em Alto contraste e Ermo dourado."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.20.2.gz",
-    "tamanho": 1412593,
-    "sha256": "928be10b245cd56e88008a0d13c7e2a16c33d22b1a679896790ce7dba7e2e2df"
+    "arquivo": "Quick_Save_Windows_5.21.0.gz",
+    "tamanho": 1430738,
+    "sha256": "32d0f89ab0a79458c94f29cb0ce466e60066ec8f9e11076d8518e64f2abf63e2"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.20.2.apk",
-    "tamanho": 1364491,
-    "sha256": "2e0e967bf91e0c4ae8e39e63641d6cd149919a450b6487964cd422b8cec87fe3"
+    "arquivo": "Quick_Save_Android_5.21.0.apk",
+    "tamanho": 1380938,
+    "sha256": "d88bf40220d975e6b00ed21d4adf3856371efd26445a2c01191caf2b71a11c0f"
   }
 }
