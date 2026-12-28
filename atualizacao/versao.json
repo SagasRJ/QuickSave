@@ -1,20 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.18.8",
-  "data": "2026-12-27",
+  "versao": "5.19.0",
+  "data": "2026-12-28",
   "mudou": [
-    "**Teste não é jogo completo:** quando a PS Plus Deluxe só libera algumas horas de um jogo, o app diz que é teste e por quanto tempo.",
-    "**Todas as assinaturas do jogo:** PS Plus, Game Pass (com o plano certo, também no PC), EA Play, Ubisoft+ e GTA+."
+    "**Botões com a cara de cada layout:** filtros, plataformas, abas, caixas de escolha e botões comuns, nas 15 aparências.",
+    "**Preços mais fáceis de ler:** no Medieval, o 0 parecia um 8 ou uma letra. No Cordel e no Fliperama, os números também ficaram claros.",
+    "**Sugestão de jogo na tela inicial:** um jogo em promoção forte, do seu gosto ou de surpresa, com uma animação para cada layout.",
+    "**Gift cards:** aba própria, e a economia somada nos Achados.",
+    "**Lista de desejos:** marque o que já comprou, selecione vários de uma vez e desfaça se errar."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.18.8.gz",
-    "tamanho": 1322814,
-    "sha256": "8c480595edd1dd1844c8d1f98462969e5075f020d7a5c0eaed5cb4440bcee77a"
+    "arquivo": "Quick_Save_Windows_5.19.0.gz",
+    "tamanho": 1400047,
+    "sha256": "bf4cc5bc620bb0b62dc617ee8809bd950e4219de35314fcae5bdbf990692f486"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.18.8.apk",
-    "tamanho": 1293311,
-    "sha256": "325e0a8d8ea76b73f29bad06f5d4ca82e357757f8624d1a3211b363f70c31401"
+    "arquivo": "Quick_Save_Android_5.19.0.apk",
+    "tamanho": 1356172,
+    "sha256": "088782581aad47be4cfdec18f64b015d3baf6ebbf2110ca5395c8bbfe345e9d8"
   }
 }
