@@ -1,22 +1,22 @@
 {
   "formato": 1,
-  "versao": "5.22.0",
+  "versao": "5.22.1",
   "data": "2026-12-28",
   "mudou": [
+    "**Botões da página do jogo:** Trailer, HowLongToBeat, IGDB e Epic agora abrem a página do próprio jogo, e não uma busca. Se o app não achar a página certa, o botão não aparece.",
+    "**Jogos da Nintendo:** descrição, imagens e informações vêm do site da Nintendo do Brasil, em português.",
     "**Conheça o jogo:** a página de cada jogo agora traz descrição, imagens que ampliam, links e informações como desenvolvedora, lançamento e gênero.",
-    "**Vitrine, no computador:** ganhou uma aba própria no topo, botão novo nos cartões e uma abinha discreta no canto. A aba explica para que ela serve.",
-    "**Instant Gaming na Vitrine:** entra junto com as lojas oficiais, só com keys que ativam no Brasil. Dá para desligar na própria Vitrine.",
-    "**Gift cards do Xbox no PC:** eles também valem na Microsoft Store e no Game Pass, então aparecem quando você escolhe PC."
+    "**Vitrine, no computador:** ganhou uma aba própria no topo, botão novo nos cartões e uma abinha discreta no canto. A aba explica para que ela serve."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.22.0.gz",
-    "tamanho": 1441157,
-    "sha256": "319d8bc8b8212ecd57536602e9bdd4b2ec925e8614d4290cc1caac614a40ab59"
+    "arquivo": "Quick_Save_Windows_5.22.1.gz",
+    "tamanho": 1450972,
+    "sha256": "b4f90fdd7a55e28a5dfdab0a3577b4e8b40e3efae6c459843828a28f4c56c785"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.22.0.apk",
-    "tamanho": 1389191,
-    "sha256": "9c38be12f3070705d4abe3b9a2ff3385d28f1a1ac68fb286095b61c574ab2bc3"
+    "arquivo": "Quick_Save_Android_5.22.1.apk",
+    "tamanho": 1393354,
+    "sha256": "e2c16af1d333c92bbd01a6d00e8a12c5db1062edcd77558d9d9c04ca7929ffa3"
   }
 }
