@@ -1,22 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.20.0",
+  "versao": "5.20.1",
   "data": "2026-12-28",
   "mudou": [
+    "**Sugestão de jogo logo ao abrir:** no celular ela aparece já na primeira tela, sem precisar rolar.",
+    "**Buscas recentes mais enxutas:** uma linha só, com os botões no desenho de cada layout, no celular e no computador.",
     "**Gift cards em 7 lojas:** Hype, Nuuvem, Zero3, GCM Games, THKeys, PlayGamesCard e LacerdaGames, só com o que está mais barato que o valor do cartão.",
     "**Cupons:** o app lê os cupons que a Nuuvem e a Zero3 publicam, mostra o preço final e copia o código para você.",
-    "**Plataformas:** os botões de PC, PlayStation, Nintendo e Xbox agora valem também na aba Gift cards. No PC aparecem os cartões da Blizzard.",
-    "**Capinhas e filtros:** cada cartão tem sua capa, e dá para escolher por loja e por valor."
+    "**Plataformas:** os botões de PC, PlayStation, Nintendo e Xbox agora valem também na aba Gift cards. No PC aparecem os cartões da Blizzard."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.20.0.gz",
-    "tamanho": 1408408,
-    "sha256": "b8456a4c29dc65723178c06e72fc1caa7c9dca118ed69dca297bc0797f1d8c62"
+    "arquivo": "Quick_Save_Windows_5.20.1.gz",
+    "tamanho": 1409061,
+    "sha256": "9b1f7427e70cb6d253d7e33131c7068eaf1667cae0afb2765a96766f77e43cd5"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.20.0.apk",
+    "arquivo": "Quick_Save_Android_5.20.1.apk",
     "tamanho": 1364429,
-    "sha256": "a4301ed05f75f2200241666255221cf25c78e7e5dcccc136f19096dd0bcdd849"
+    "sha256": "b9d3ab1324d457124b5ee755268bf6328021dc7bd82bde8a5a349b6f0d17dbf2"
   }
 }
