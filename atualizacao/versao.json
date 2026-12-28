@@ -1,23 +1,22 @@
 {
   "formato": 1,
-  "versao": "5.21.1",
+  "versao": "5.22.0",
   "data": "2026-12-28",
   "mudou": [
+    "**Conheça o jogo:** a página de cada jogo agora traz descrição, imagens que ampliam, links e informações como desenvolvedora, lançamento e gênero.",
+    "**Vitrine, no computador:** ganhou uma aba própria no topo, botão novo nos cartões e uma abinha discreta no canto. A aba explica para que ela serve.",
     "**Instant Gaming na Vitrine:** entra junto com as lojas oficiais, só com keys que ativam no Brasil. Dá para desligar na própria Vitrine.",
-    "**Gift cards do Xbox no PC:** eles também valem na Microsoft Store e no Game Pass, então aparecem quando você escolhe PC.",
-    "**Vitrine:** separe jogos, mostre um por um em tela cheia com os preços já carregados e veja o total no fim. Comece em Achados, em Montar uma vitrine.",
-    "**Preço da eShop do Brasil:** alguns jogos de Nintendo Switch, como os Switch 2 Edition, apareciam sem preço no Brasil. Corrigido.",
-    "**Capas inteiras:** a animação da sugestão não corta mais as capas deitadas."
+    "**Gift cards do Xbox no PC:** eles também valem na Microsoft Store e no Game Pass, então aparecem quando você escolhe PC."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.21.1.gz",
-    "tamanho": 1431816,
-    "sha256": "0c5ebf501521d7244a396f9b280d0e7176a3ded50960fed0decd324678b5869a"
+    "arquivo": "Quick_Save_Windows_5.22.0.gz",
+    "tamanho": 1441157,
+    "sha256": "319d8bc8b8212ecd57536602e9bdd4b2ec925e8614d4290cc1caac614a40ab59"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.21.1.apk",
-    "tamanho": 1380938,
-    "sha256": "9ac79dec366de0e8f6279741cb197ec2db3579ede8fa33f9ca5067b825bc3a19"
+    "arquivo": "Quick_Save_Android_5.22.0.apk",
+    "tamanho": 1389191,
+    "sha256": "9c38be12f3070705d4abe3b9a2ff3385d28f1a1ac68fb286095b61c574ab2bc3"
   }
 }
