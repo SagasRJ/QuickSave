@@ -1,22 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.22.1",
+  "versao": "5.22.2",
   "data": "2026-12-28",
   "mudou": [
-    "**Botões da página do jogo:** Trailer, HowLongToBeat, IGDB e Epic agora abrem a página do próprio jogo, e não uma busca. Se o app não achar a página certa, o botão não aparece.",
-    "**Jogos da Nintendo:** descrição, imagens e informações vêm do site da Nintendo do Brasil, em português.",
-    "**Conheça o jogo:** a página de cada jogo agora traz descrição, imagens que ampliam, links e informações como desenvolvedora, lançamento e gênero.",
-    "**Vitrine, no computador:** ganhou uma aba própria no topo, botão novo nos cartões e uma abinha discreta no canto. A aba explica para que ela serve."
+    "**Surpresa na página inicial:** atalhos na capa para adicionar ou remover o jogo da lista de desejos e da Vitrine (computador).",
+    "**Lista de desejos nos Achados:** o botão da bolsinha expande para a esquerda com o texto, assim como o da Vitrine expande para a direita.",
+    "**Jogos grátis:** novas promoções de 100% da Epic Games (Brasil), além dos jogos em destaque, e promoções de jogos pagos na itch.io."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.22.1.gz",
-    "tamanho": 1450972,
-    "sha256": "b4f90fdd7a55e28a5dfdab0a3577b4e8b40e3efae6c459843828a28f4c56c785"
+    "arquivo": "Quick_Save_Windows_5.22.2.gz",
+    "tamanho": 1457223,
+    "sha256": "71135c391c5cda30c03dcc58b345322fa503f1be823093dda355b087b686b970"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.22.1.apk",
-    "tamanho": 1393354,
-    "sha256": "e2c16af1d333c92bbd01a6d00e8a12c5db1062edcd77558d9d9c04ca7929ffa3"
+    "arquivo": "Quick_Save_Android_5.22.2.apk",
+    "tamanho": 1397450,
+    "sha256": "d45aab7e76ef7d6f8c9c70d6191c2a88a4a23288670b780539c62fcec61d2f99"
   }
 }
