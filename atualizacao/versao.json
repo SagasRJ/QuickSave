@@ -1,21 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.22.5",
-  "data": "2026-12-28",
+  "versao": "5.22.6",
+  "data": "2026-12-29",
   "mudou": [
-    "**Humble Choice:** reconhecimento automático de anúncios públicos de pacotes elegíveis, com condições, preço e validade.",
-    "**Humble Choice:** destaque identificado na página oficial, jogos secundários menores e contagem dos jogos com classificação confirmada.",
-    "**Gift cards:** melhor oferta visível; botão Outras lojas expande e recolhe as alternativas."
+    "**Busca:** histórico recente no campo de pesquisa, indicador de carregamento e abertura antecipada de fichas pelo Player’s Vault quando o jogo é identificado com segurança.",
+    "**Preços:** edições sem oferta atual não aparecem nas abas; preços de outras plataformas com indicação de recorde; deduplicação de GOG e Green Man Gaming.",
+    "**Sugestões e Vitrine:** opção de desligar as animações, indicador e limites de cache.",
+    "**Humble Choice:** títulos da seleção na ordem oficial, destaque independente e classificação informativa.",
+    "**Gift cards:** atualização da consulta da Nuuvem e correções no cache."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.22.5.gz",
-    "tamanho": 1472592,
-    "sha256": "36f3b63879ad602a314a45fb963324cf97bc6ce0838c6956b7138940cf70b43c"
+    "arquivo": "Quick_Save_Windows_5.22.6.gz",
+    "tamanho": 1476392,
+    "sha256": "0f8916d88e7e9582d7033fdc1353fcc2737de4789a43a526d1ae2885dd0c69c2"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.22.5.apk",
-    "tamanho": 1409739,
-    "sha256": "913041cbd2c9f7de1a142a126e577e2796a5df06123aa4dd22ff3b10a1a43252"
+    "arquivo": "Quick_Save_Android_5.22.6.apk",
+    "tamanho": 1409737,
+    "sha256": "2a21d05b71f4608cae2be368f04572c557eddb2c46f28cc81aada6e3899638d1"
   }
 }
