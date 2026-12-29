@@ -1,23 +1,25 @@
 {
   "formato": 1,
-  "versao": "5.23.5",
+  "versao": "5.23.6",
   "data": "2026-12-29",
   "mudou": [
-    "**Cupom não confirmado:** o preço principal agora é sempre sem ele. O valor com cupom aparece entre parênteses, com o código e o aviso para conferir no checkout.",
-    "**GamersGate:** aviso no menor preço quando vale testar um cupom de criador, com botão de copiar. Não aparece em pré-venda nem nos primeiros 90 dias.",
-    "**Green Man Gaming:** aviso quando o desconto de cliente XP pode deixar o jogo mais barato que nas outras lojas.",
-    "**Nuuvem:** o cupom de um jogo específico diz para qual jogo ele vale.",
-    "**Jogos grátis e Humble Choice:** jogos para maiores de 18 anos voltam a aparecer. Conteúdo sexual explícito continua fora."
+    "**Preço com cupom:** o valor que o jogo pode atingir aparece entre parênteses no topo, no cartão do PC e na linha da loja, com os códigos para copiar.",
+    "**GamersGate:** entraram os cupons ITAD15 e GGD15, além dos de criadores.",
+    "**Nuuvem:** voltou a leitura dos cupons de jogos de PC, que não estavam aparecendo.",
+    "**Green Man Gaming:** a estimativa para cliente XP aparece também no cartão do PC e na lista de lojas.",
+    "**Humble Choice:** a capa do jogo principal aparece, tocar em um jogo abre a página dele no app, e há um botão para a Humble Bundle.",
+    "**Mercado cinza:** com a chave do GG.deals, o menor preço de key de hoje aparece nessa área.",
+    "**Copiar cupom:** o botão segue o estilo do visual escolhido."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.23.5.gz",
-    "tamanho": 1516728,
-    "sha256": "4da13235734d1b43f655fc6ea8a27c3b630e1fa5f86867a7d930c200eb4faa3b"
+    "arquivo": "Quick_Save_Windows_5.23.6.gz",
+    "tamanho": 1517603,
+    "sha256": "3e4cb3a15058582fe8333bd1150be88891d21f61bd3bc6703ad1d2bfc33ad83a"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.23.5.apk",
+    "arquivo": "Quick_Save_Android_5.23.6.apk",
     "tamanho": 1438404,
-    "sha256": "a38851888a7ab98f6deac904f6a11132d24d2ed9d8b923b083d7c1568e54c0a0"
+    "sha256": "2d0b71c0441e2f55fc1d1021f850fc0c9a70d411ee65c30851309b3259fe3e38"
   }
 }
