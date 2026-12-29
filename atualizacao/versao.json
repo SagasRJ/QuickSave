@@ -1,23 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.22.8",
+  "versao": "5.23.2",
   "data": "2026-12-29",
   "mudou": [
-    "**Sugestões:** sorteio a partir da reserva local e troca de jogo sem esperar pela comparação de preços.",
-    "**Busca:** clique fora do campo fecha o histórico, inclusive no topo.",
-    "**Windows:** controle de rolagem abaixo dos botões da janela.",
-    "**Humble Choice:** mosaico compacto no Android e preço normal da assinatura estimado em reais, com valor original em dólares.",
-    "**Nuuvem:** identificação de títulos com sufixos de plataforma nas ofertas confirmadas."
+    "**Gift cards:** lista de desejos com acompanhamento de preço e ofertas por loja.",
+    "**Assinaturas:** chave Gift cards/Assinaturas, ofertas com desconto confirmado, comparação por plano, duração e plataforma, e acompanhamento de preço.",
+    "**Compatibilidade:** EA Play Xbox separado de PC e PlayStation; cada cartão identifica onde funciona. Planos multiplataforma aparecem nos filtros correspondentes sem duplicação.",
+    "**Nuuvem:** consulta de cupons e validação de descontos confirmados para produtos elegíveis.",
+    "**Desempenho:** tarefas de atualização limitadas em segundo plano."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.22.8.gz",
-    "tamanho": 1489578,
-    "sha256": "e68e6f21705587252a8437ef429a09e866e212d3f201073ac4ec3baa3f5c85d4"
+    "arquivo": "Quick_Save_Windows_5.23.2.gz",
+    "tamanho": 1509500,
+    "sha256": "119fb626ebc0d04a245a6dcdd57fb615265d0a3fc29575e7868d6d024dd17852"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.22.8.apk",
-    "tamanho": 1417931,
-    "sha256": "364c55a9a3ba0ade0376b7abcf0ce5c35e89fbeaa6eb58a3583db44a2b57bdcf"
+    "arquivo": "Quick_Save_Android_5.23.2.apk",
+    "tamanho": 1430217,
+    "sha256": "00a500f1369eb115fae355d432bcf0a8e77ab3ec865440e4ea68670cc999eee6"
   }
 }
