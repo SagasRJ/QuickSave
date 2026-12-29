@@ -1,22 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.23.4",
+  "versao": "5.23.5",
   "data": "2026-12-29",
   "mudou": [
-    "**Gift cards e assinaturas:** atalho de desejos na própria capa, com padrão visual do aplicativo.",
-    "**Copiar cupom:** botão de rótulo fixo nos locais que já mostram código, com feedback repetível.",
-    "**Nuuvem:** descoberta de campanhas e cupons individuais confirmados para produtos elegíveis.",
-    "**GamersGate:** consulta adicional de cupons confirmados para produtos elegíveis."
+    "**Cupom não confirmado:** o preço principal agora é sempre sem ele. O valor com cupom aparece entre parênteses, com o código e o aviso para conferir no checkout.",
+    "**GamersGate:** aviso no menor preço quando vale testar um cupom de criador, com botão de copiar. Não aparece em pré-venda nem nos primeiros 90 dias.",
+    "**Green Man Gaming:** aviso quando o desconto de cliente XP pode deixar o jogo mais barato que nas outras lojas.",
+    "**Nuuvem:** o cupom de um jogo específico diz para qual jogo ele vale.",
+    "**Jogos grátis e Humble Choice:** jogos para maiores de 18 anos voltam a aparecer. Conteúdo sexual explícito continua fora."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.23.4.gz",
-    "tamanho": 1515311,
-    "sha256": "56842c09d5db04a7262559b34524faf31cac5475babb9ab0a8fb0624f1fd04f9"
+    "arquivo": "Quick_Save_Windows_5.23.5.gz",
+    "tamanho": 1516728,
+    "sha256": "4da13235734d1b43f655fc6ea8a27c3b630e1fa5f86867a7d930c200eb4faa3b"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.23.4.apk",
-    "tamanho": 1434313,
-    "sha256": "48d62f02d4063f5bf08735212833fbaacaed2e2abe68bd015e551cf0eea03da4"
+    "arquivo": "Quick_Save_Android_5.23.5.apk",
+    "tamanho": 1438404,
+    "sha256": "a38851888a7ab98f6deac904f6a11132d24d2ed9d8b923b083d7c1568e54c0a0"
   }
 }
