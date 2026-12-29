@@ -1,23 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.22.7",
+  "versao": "5.22.8",
   "data": "2026-12-29",
   "mudou": [
-    "**Sugestão:** título do novo jogo aparece enquanto carrega a capa; comparação de preços e recordes por plataforma.",
-    "**Busca:** histórico recente com capas e preços, apenas ao clicar no campo; identificação antecipada de títulos exatos enviados pelo Player’s Vault.",
-    "**Humble Choice:** destaque vertical e cartões secundários, capas com alternativa de carregamento e classificação informativa.",
-    "**Lojas:** consulta adicional à Nuuvem para ofertas confirmadas e separação de Friend Pass do jogo base.",
-    "**Interface:** reserva da faixa superior para as barras de rolagem no Windows."
+    "**Sugestões:** sorteio a partir da reserva local e troca de jogo sem esperar pela comparação de preços.",
+    "**Busca:** clique fora do campo fecha o histórico, inclusive no topo.",
+    "**Windows:** controle de rolagem abaixo dos botões da janela.",
+    "**Humble Choice:** mosaico compacto no Android e preço normal da assinatura estimado em reais, com valor original em dólares.",
+    "**Nuuvem:** identificação de títulos com sufixos de plataforma nas ofertas confirmadas."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.22.7.gz",
-    "tamanho": 1485605,
-    "sha256": "3a9909612e87a6825c051d93a286ea5d3cc66346a349a891bedaa65695a5cf3e"
+    "arquivo": "Quick_Save_Windows_5.22.8.gz",
+    "tamanho": 1489578,
+    "sha256": "e68e6f21705587252a8437ef429a09e866e212d3f201073ac4ec3baa3f5c85d4"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.22.7.apk",
-    "tamanho": 1417929,
-    "sha256": "691279d64cbfe68f27d58fb43989ef640032da3b8a956aa83d10cf3aeab86b9b"
+    "arquivo": "Quick_Save_Android_5.22.8.apk",
+    "tamanho": 1417931,
+    "sha256": "364c55a9a3ba0ade0376b7abcf0ce5c35e89fbeaa6eb58a3583db44a2b57bdcf"
   }
 }
