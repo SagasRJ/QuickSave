@@ -1,22 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.22.4",
+  "versao": "5.22.5",
   "data": "2026-12-28",
   "mudou": [
-    "**Desempenho:** troca de abas mais leve; Jogos grátis abre com indicador e monta até 12 cartões por seção inicialmente.",
-    "**Consultas:** cache limitado, menos solicitações simultâneas, pausa de consultas pendentes ao trocar de aba.",
-    "**Humble Choice:** nova seção de pacote mensal pago, com seleção de jogos verificados, antes de DLCs e extras.",
-    "**Jogos grátis:** descrição distingue jogos gratuitos, incluídos em assinaturas e pacotes pagos."
+    "**Humble Choice:** reconhecimento automático de anúncios públicos de pacotes elegíveis, com condições, preço e validade.",
+    "**Humble Choice:** destaque identificado na página oficial, jogos secundários menores e contagem dos jogos com classificação confirmada.",
+    "**Gift cards:** melhor oferta visível; botão Outras lojas expande e recolhe as alternativas."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.22.4.gz",
-    "tamanho": 1469246,
-    "sha256": "eb1b627b3a0cad7b2a51f5a9d96d86a074433dfbae28f70765ee609a5b0073bd"
+    "arquivo": "Quick_Save_Windows_5.22.5.gz",
+    "tamanho": 1472592,
+    "sha256": "36f3b63879ad602a314a45fb963324cf97bc6ce0838c6956b7138940cf70b43c"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.22.4.apk",
-    "tamanho": 1405642,
-    "sha256": "1d40196b9d7f47c404ccd73060201837a69f41a7a46e36101c0f137f1f643ac3"
+    "arquivo": "Quick_Save_Android_5.22.5.apk",
+    "tamanho": 1409739,
+    "sha256": "913041cbd2c9f7de1a142a126e577e2796a5df06123aa4dd22ff3b10a1a43252"
   }
 }
