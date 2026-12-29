@@ -1,21 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.22.2",
+  "versao": "5.22.3",
   "data": "2026-12-28",
   "mudou": [
-    "**Surpresa na página inicial:** atalhos na capa para adicionar ou remover o jogo da lista de desejos e da Vitrine (computador).",
-    "**Lista de desejos nos Achados:** o botão da bolsinha expande para a esquerda com o texto, assim como o da Vitrine expande para a direita.",
-    "**Jogos grátis:** novas promoções de 100% da Epic Games (Brasil), além dos jogos em destaque, e promoções de jogos pagos na itch.io."
+    "**Gift cards:** outras lojas aparecem em botões separados, com nome, preço e condições de compra, adaptados aos 15 layouts.",
+    "**Ações na capa:** revisão dos botões de desejos e Vitrine nos layouts; o atalho da surpresa fica visível no Android.",
+    "**Ficha do jogo:** indicadores durante a busca de preços, informações, links e imagens.",
+    "**Jogos grátis:** Epic Games aparece primeiro; itch.io tem seção própria no fim da página, depois de DLCs e extras.",
+    "**Títulos da Epic:** usa títulos oficiais em inglês quando disponíveis, mantendo região e preço brasileiros."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.22.2.gz",
-    "tamanho": 1457223,
-    "sha256": "71135c391c5cda30c03dcc58b345322fa503f1be823093dda355b087b686b970"
+    "arquivo": "Quick_Save_Windows_5.22.3.gz",
+    "tamanho": 1461165,
+    "sha256": "99286c18affddfe426d226ec44174702d9f99d6ea03319b545e5a8ab25017806"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.22.2.apk",
-    "tamanho": 1397450,
-    "sha256": "d45aab7e76ef7d6f8c9c70d6191c2a88a4a23288670b780539c62fcec61d2f99"
+    "arquivo": "Quick_Save_Android_5.22.3.apk",
+    "tamanho": 1401546,
+    "sha256": "5825cf75492840d6a93efb4b415003e54dac0562bc8f00fe3230aa690ff1e8cc"
   }
 }
