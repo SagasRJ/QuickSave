@@ -1,23 +1,22 @@
 {
   "formato": 1,
-  "versao": "5.22.3",
+  "versao": "5.22.4",
   "data": "2026-12-28",
   "mudou": [
-    "**Gift cards:** outras lojas aparecem em botões separados, com nome, preço e condições de compra, adaptados aos 15 layouts.",
-    "**Ações na capa:** revisão dos botões de desejos e Vitrine nos layouts; o atalho da surpresa fica visível no Android.",
-    "**Ficha do jogo:** indicadores durante a busca de preços, informações, links e imagens.",
-    "**Jogos grátis:** Epic Games aparece primeiro; itch.io tem seção própria no fim da página, depois de DLCs e extras.",
-    "**Títulos da Epic:** usa títulos oficiais em inglês quando disponíveis, mantendo região e preço brasileiros."
+    "**Desempenho:** troca de abas mais leve; Jogos grátis abre com indicador e monta até 12 cartões por seção inicialmente.",
+    "**Consultas:** cache limitado, menos solicitações simultâneas, pausa de consultas pendentes ao trocar de aba.",
+    "**Humble Choice:** nova seção de pacote mensal pago, com seleção de jogos verificados, antes de DLCs e extras.",
+    "**Jogos grátis:** descrição distingue jogos gratuitos, incluídos em assinaturas e pacotes pagos."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.22.3.gz",
-    "tamanho": 1461165,
-    "sha256": "99286c18affddfe426d226ec44174702d9f99d6ea03319b545e5a8ab25017806"
+    "arquivo": "Quick_Save_Windows_5.22.4.gz",
+    "tamanho": 1469246,
+    "sha256": "eb1b627b3a0cad7b2a51f5a9d96d86a074433dfbae28f70765ee609a5b0073bd"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.22.3.apk",
-    "tamanho": 1401546,
-    "sha256": "5825cf75492840d6a93efb4b415003e54dac0562bc8f00fe3230aa690ff1e8cc"
+    "arquivo": "Quick_Save_Android_5.22.4.apk",
+    "tamanho": 1405642,
+    "sha256": "1d40196b9d7f47c404ccd73060201837a69f41a7a46e36101c0f137f1f643ac3"
   }
 }
