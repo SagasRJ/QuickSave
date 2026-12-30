@@ -1,24 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.24.1",
-  "data": "2026-12-29",
+  "versao": "5.24.2",
+  "data": "2026-12-30",
   "mudou": [
-    "**Bem mais rápido:** uma loja que não responde não segura mais as outras. As versões, DLCs e bundles aparecem logo no começo, e a Vitrine busca os preços em poucos segundos.",
-    "**Nuuvem:** volta a aparecer nos celulares em que alguma loja travava a fila, e a Vitrine também passa a vê-la em jogos com dois nomes.",
-    "**Bundles na Vitrine e na lista de desejos:** o preço é encontrado mesmo quando o bundle veio da loja do console.",
-    "**Lista de desejos:** busca pelo nome dentro da lista, que agora comporta 300 jogos.",
-    "**Cupons:** quatro por coluna, e a próxima coluna sempre abre ao lado.",
-    "**Jogos grátis:** as capas do Amazon Luna carregam mais rápido e ficam guardadas. As assinaturas também carregam em segundo plano."
+    "**Sugestão de jogo:** além do menor preço, agora avisa quando sai mais barato com cupom, com gift card ou no mercado cinza.",
+    "**Um jogo só:** edições que só mudam de aparelho, como Pocket Edition e Console Edition, aparecem juntas, com os preços de PC, PlayStation e Xbox lado a lado.",
+    "**Cupons da Nuuvem:** o app também encontra os cupons anunciados só na página inicial da loja, inclusive os que valem para gift cards.",
+    "**Nuuvem:** o produto de Xbox não se mistura mais com o de PC quando os dois têm o mesmo nome.",
+    "**Capas:** quando a Steam troca a imagem de um jogo, a lista de desejos, a Vitrine e os jogos grátis buscam a nova sozinhos."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.24.1.gz",
-    "tamanho": 1546839,
-    "sha256": "a4b7a5c9494f091f06c68c2948fe204358b82a3330e98dbbd5d9587424c4e8e1"
+    "arquivo": "Quick_Save_Windows_5.24.2.gz",
+    "tamanho": 1555485,
+    "sha256": "f33bd576ca0074d02b910818f6f32faf76e2db166c14d0e0b97a014aca3754b9"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.24.1.apk",
-    "tamanho": 1458884,
-    "sha256": "95db8aa46e3dd35f004fab79cf414f9a823d1b0026c7e733ca868def03c4f202"
+    "arquivo": "Quick_Save_Android_5.24.2.apk",
+    "tamanho": 1462980,
+    "sha256": "244e9782097532274bc4743134565c8c19e060c50be3dc8bdc89f86fc4ea6d36"
   }
 }
