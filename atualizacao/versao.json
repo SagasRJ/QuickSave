@@ -1,25 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.23.6",
+  "versao": "5.23.7",
   "data": "2026-12-29",
   "mudou": [
-    "**Preço com cupom:** o valor que o jogo pode atingir aparece entre parênteses no topo, no cartão do PC e na linha da loja, com os códigos para copiar.",
-    "**GamersGate:** entraram os cupons ITAD15 e GGD15, além dos de criadores.",
-    "**Nuuvem:** voltou a leitura dos cupons de jogos de PC, que não estavam aparecendo.",
-    "**Green Man Gaming:** a estimativa para cliente XP aparece também no cartão do PC e na lista de lojas.",
-    "**Humble Choice:** a capa do jogo principal aparece, tocar em um jogo abre a página dele no app, e há um botão para a Humble Bundle.",
-    "**Mercado cinza:** com a chave do GG.deals, o menor preço de key de hoje aparece nessa área.",
-    "**Copiar cupom:** o botão segue o estilo do visual escolhido."
+    "**Green Man Gaming:** o app agora sabe quais jogos costumam ter desconto para clientes XP e calcula a estimativa com a porcentagem de cada um.",
+    "**Selo XP:** o valor aparece em destaque, na cor do preço principal, com a etiqueta XP e a medalha de bronze.",
+    "**Ir direto à loja:** os avisos de cupom e de XP ganharam um botão que abre a página do jogo na loja.",
+    "**GameBillet e Difmark:** entraram na busca, a primeira como loja oficial e a segunda no mercado cinza, só com o que ativa no Brasil.",
+    "**Cupons:** a lista de códigos passa a ser atualizada sem precisar de versão nova."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.23.6.gz",
-    "tamanho": 1517603,
-    "sha256": "3e4cb3a15058582fe8333bd1150be88891d21f61bd3bc6703ad1d2bfc33ad83a"
+    "arquivo": "Quick_Save_Windows_5.23.7.gz",
+    "tamanho": 1522843,
+    "sha256": "ee0bed30ddafe678f8898da0dc9e7d0ebe54863cb149cd8223c39d4663f3c706"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.23.6.apk",
-    "tamanho": 1438404,
-    "sha256": "2d0b71c0441e2f55fc1d1021f850fc0c9a70d411ee65c30851309b3259fe3e38"
+    "arquivo": "Quick_Save_Android_5.23.7.apk",
+    "tamanho": 1442500,
+    "sha256": "9c24d4ecdbbd9f8b601211e8e2019054c8b6b1d29bf1734442f961d6e75a5e04"
   }
 }

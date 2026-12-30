@@ -1,0 +1,42 @@
+{
+  "formato": 1,
+  "quando": "2026-12-29",
+  "lojas": {
+    "GamersGate": [
+      {
+        "cod": "ITAD15",
+        "pct": 15
+      },
+      {
+        "cod": "GGD15",
+        "pct": 15
+      },
+      {
+        "cod": "GAMEPLAYSCASSI",
+        "pct": 10,
+        "geral": true
+      },
+      {
+        "cod": "QUANTOQUEVAICUSTAR",
+        "pct": 10,
+        "geral": true
+      }
+    ],
+    "GameBillet": [
+      {
+        "cod": "extra16",
+        "pct": 16
+      },
+      {
+        "cod": "Extra12sa",
+        "pct": 12
+      }
+    ],
+    "Difmark": [
+      {
+        "cod": "GGDEALS",
+        "pct": 16
+      }
+    ]
+  }
+}
