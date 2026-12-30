@@ -1,20 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.24.5",
+  "versao": "5.24.6",
   "data": "2026-12-30",
   "mudou": [
-    "**Gift card na lista de plataformas:** no alto da página do jogo, embaixo do preço do PlayStation, do Nintendo e do Xbox, o app mostra quanto o jogo sai com gift card, mesmo quando o mais barato é outra plataforma.",
-    "**Busca sem travar:** escrever o nome do jogo depressa não deixa mais as letras atrasadas na tela."
+    "**Apoiar o projeto:** na tela inicial e nos Ajustes, quem quiser pode fazer um Pix para apoiar o Quick Save. Não libera nada a mais e nunca abre sozinho."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.24.5.gz",
-    "tamanho": 1559997,
-    "sha256": "370e87d293a954ac0bfcf90546e5990b7495e006ffaa78b17183fcc00a925717"
+    "arquivo": "Quick_Save_Windows_5.24.6.gz",
+    "tamanho": 1565364,
+    "sha256": "260a6932f63b592c94c3554ffdb44d989daedde019f97599613a8ed5ca676fc6"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.24.5.apk",
-    "tamanho": 1467076,
-    "sha256": "ce2f985a94335aab10e2d7e445afb69e6a8833730da60b5c87c9ede0d0746f3f"
+    "arquivo": "Quick_Save_Android_5.24.6.apk",
+    "tamanho": 1471233,
+    "sha256": "9f864636be3ed0ce0044e471d2e3d11335276f8644665b4c48b10dad49809b09"
   }
 }
