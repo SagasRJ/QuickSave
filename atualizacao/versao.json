@@ -1,23 +1,24 @@
 {
   "formato": 1,
-  "versao": "5.23.7",
+  "versao": "5.23.8",
   "data": "2026-12-29",
   "mudou": [
-    "**Green Man Gaming:** o app agora sabe quais jogos costumam ter desconto para clientes XP e calcula a estimativa com a porcentagem de cada um.",
-    "**Selo XP:** o valor aparece em destaque, na cor do preço principal, com a etiqueta XP e a medalha de bronze.",
-    "**Ir direto à loja:** os avisos de cupom e de XP ganharam um botão que abre a página do jogo na loja.",
-    "**GameBillet e Difmark:** entraram na busca, a primeira como loja oficial e a segunda no mercado cinza, só com o que ativa no Brasil.",
-    "**Cupons:** a lista de códigos passa a ser atualizada sem precisar de versão nova."
+    "**Busca:** encontra o jogo com ou sem espaço no nome, como megaman 11, dragonball ou bio shock.",
+    "**Edições:** o nome do jogo repetido em japonês ou em outro alfabeto não aparece mais como se fosse outra edição.",
+    "**Cupons:** os códigos ficam atrás do botão Mostrar cupons disponíveis, e o botão de copiar ficou menor.",
+    "**Preço XP e com cupom:** no cartão do PC, o valor usa a cor do preço principal. O aviso explica que é preciso estar com a conta logada e ter nível Bronze ou maior.",
+    "**Humble Choice:** corrigida a leitura do cupom anunciado, e o botão abre a página inicial da Humble Bundle.",
+    "**Difmark:** as ofertas voltam a aparecer no mercado cinza, com aviso de cartão internacional e taxas."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.23.7.gz",
-    "tamanho": 1522843,
-    "sha256": "ee0bed30ddafe678f8898da0dc9e7d0ebe54863cb149cd8223c39d4663f3c706"
+    "arquivo": "Quick_Save_Windows_5.23.8.gz",
+    "tamanho": 1527261,
+    "sha256": "07992ea78724bfe78da9fe614aa510a3409e6def6f8046820a817f60fb4d247b"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.23.7.apk",
-    "tamanho": 1442500,
-    "sha256": "9c24d4ecdbbd9f8b601211e8e2019054c8b6b1d29bf1734442f961d6e75a5e04"
+    "arquivo": "Quick_Save_Android_5.23.8.apk",
+    "tamanho": 1446596,
+    "sha256": "d30f9b0b94b803122a6f0ee7989c41f2547dd34fa37b99e7cab6561290077352"
   }
 }
