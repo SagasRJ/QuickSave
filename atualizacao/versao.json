@@ -1,19 +1,20 @@
 {
   "formato": 1,
-  "versao": "5.24.6",
+  "versao": "5.25.0",
   "data": "2026-12-30",
   "mudou": [
-    "**Apoiar o projeto:** na tela inicial e nos Ajustes, quem quiser pode fazer um Pix para apoiar o Quick Save. Não libera nada a mais e nunca abre sozinho."
+    "**Conta:** a lista de desejos, a Vitrine, as plataformas, o visual e os ajustes ficam iguais no Windows, no Android e no site. É a mesma conta do Player's Vault, só com nome e senha. É opcional: em Ajustes, Sua conta.",
+    "**Apoiar o projeto:** ajuste no texto e no código do Pix."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.24.6.gz",
-    "tamanho": 1565364,
-    "sha256": "260a6932f63b592c94c3554ffdb44d989daedde019f97599613a8ed5ca676fc6"
+    "arquivo": "Quick_Save_Windows_5.25.0.gz",
+    "tamanho": 1584221,
+    "sha256": "aa49a57df354c2592229ee4ef459275af043116dc179c9a9e7e96876351d3df9"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.24.6.apk",
-    "tamanho": 1471233,
-    "sha256": "9f864636be3ed0ce0044e471d2e3d11335276f8644665b4c48b10dad49809b09"
+    "arquivo": "Quick_Save_Android_5.25.0.apk",
+    "tamanho": 1483582,
+    "sha256": "719b7597bb599c4cfc0e72446a11a425d8a01077fb2e6b16971fc07a031cd179"
   }
 }
