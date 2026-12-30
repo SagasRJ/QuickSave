@@ -1,22 +1,26 @@
 {
   "formato": 1,
-  "versao": "5.23.9",
+  "versao": "5.24.0",
   "data": "2026-12-29",
   "mudou": [
-    "**Mercado cinza:** quando a key de um revendedor está mais barata que a loja oficial, o valor aparece também no topo, com o aviso do que é esse tipo de site.",
-    "**GamersGate:** entraram sete cupons de criadores de conteúdo, de 10%.",
-    "**Muitos cupons:** ficam agrupados pelo desconto e em colunas, para a lista não ficar comprida.",
-    "**Copiar cupom:** o botão menor virou o padrão em todo o app e em todos os visuais."
+    "**Bundles:** aba nova, depois das DLCs, com os pacotes que trazem o jogo, o que vem em cada um e o preço. Eles não contam no menor preço do jogo, podem ser achados pelo nome e entram na lista de desejos e na Vitrine.",
+    "**DLCs:** as capas abrem na própria página do jogo, com preço de hoje e histórico de cada uma.",
+    "**Nuuvem:** o app confere na lista oficial se o jogo aceita o cupom, e encontra jogos que antes ficavam de fora por causa do nome.",
+    "**Mesmo jogo com dois nomes:** Resident Evil 2 e Biohazard RE:2 não aparecem mais separados. A regra vale para todos os jogos.",
+    "**Mercado cinza:** aviso curto no topo, e o botão Confira aqui leva direto à lista.",
+    "**Cupons:** no máximo quatro por coluna, e também no cartão de PC.",
+    "**Mais rápido:** Achados, Jogos grátis e Gift cards começam a carregar em segundo plano, e as últimas listas de Jogos grátis e do Humble Choice ficam guardadas.",
+    "**Vitrine:** Limpar a Vitrine fica ao lado dos outros botões."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.23.9.gz",
-    "tamanho": 1528547,
-    "sha256": "5277729e3086bc6e0aa6fc0bceaa84014952ef4361bacd73e7ccb26ec7d79ad0"
+    "arquivo": "Quick_Save_Windows_5.24.0.gz",
+    "tamanho": 1542202,
+    "sha256": "3be7e49e74077d037397aa4eaa7a7b9e3286583d966b9402997727b97ab4d6d7"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.23.9.apk",
-    "tamanho": 1446596,
-    "sha256": "22ce6909e59a31a7c3fa2c0169eaad43588e078655c09fb53b4b2dd82bfabfc7"
+    "arquivo": "Quick_Save_Android_5.24.0.apk",
+    "tamanho": 1454788,
+    "sha256": "370deec816690db0e0e37614be8fab1560c2a7b321e7ee5ff0367958c0dda240"
   }
 }
