@@ -1,26 +1,24 @@
 {
   "formato": 1,
-  "versao": "5.24.0",
+  "versao": "5.24.1",
   "data": "2026-12-29",
   "mudou": [
-    "**Bundles:** aba nova, depois das DLCs, com os pacotes que trazem o jogo, o que vem em cada um e o preço. Eles não contam no menor preço do jogo, podem ser achados pelo nome e entram na lista de desejos e na Vitrine.",
-    "**DLCs:** as capas abrem na própria página do jogo, com preço de hoje e histórico de cada uma.",
-    "**Nuuvem:** o app confere na lista oficial se o jogo aceita o cupom, e encontra jogos que antes ficavam de fora por causa do nome.",
-    "**Mesmo jogo com dois nomes:** Resident Evil 2 e Biohazard RE:2 não aparecem mais separados. A regra vale para todos os jogos.",
-    "**Mercado cinza:** aviso curto no topo, e o botão Confira aqui leva direto à lista.",
-    "**Cupons:** no máximo quatro por coluna, e também no cartão de PC.",
-    "**Mais rápido:** Achados, Jogos grátis e Gift cards começam a carregar em segundo plano, e as últimas listas de Jogos grátis e do Humble Choice ficam guardadas.",
-    "**Vitrine:** Limpar a Vitrine fica ao lado dos outros botões."
+    "**Bem mais rápido:** uma loja que não responde não segura mais as outras. As versões, DLCs e bundles aparecem logo no começo, e a Vitrine busca os preços em poucos segundos.",
+    "**Nuuvem:** volta a aparecer nos celulares em que alguma loja travava a fila, e a Vitrine também passa a vê-la em jogos com dois nomes.",
+    "**Bundles na Vitrine e na lista de desejos:** o preço é encontrado mesmo quando o bundle veio da loja do console.",
+    "**Lista de desejos:** busca pelo nome dentro da lista, que agora comporta 300 jogos.",
+    "**Cupons:** quatro por coluna, e a próxima coluna sempre abre ao lado.",
+    "**Jogos grátis:** as capas do Amazon Luna carregam mais rápido e ficam guardadas. As assinaturas também carregam em segundo plano."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.24.0.gz",
-    "tamanho": 1542202,
-    "sha256": "3be7e49e74077d037397aa4eaa7a7b9e3286583d966b9402997727b97ab4d6d7"
+    "arquivo": "Quick_Save_Windows_5.24.1.gz",
+    "tamanho": 1546839,
+    "sha256": "a4b7a5c9494f091f06c68c2948fe204358b82a3330e98dbbd5d9587424c4e8e1"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.24.0.apk",
-    "tamanho": 1454788,
-    "sha256": "370deec816690db0e0e37614be8fab1560c2a7b321e7ee5ff0367958c0dda240"
+    "arquivo": "Quick_Save_Android_5.24.1.apk",
+    "tamanho": 1458884,
+    "sha256": "95db8aa46e3dd35f004fab79cf414f9a823d1b0026c7e733ca868def03c4f202"
   }
 }
