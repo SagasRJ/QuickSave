@@ -1,23 +1,22 @@
 {
   "formato": 1,
-  "versao": "5.24.2",
+  "versao": "5.24.3",
   "data": "2026-12-30",
   "mudou": [
-    "**Sugestão de jogo:** além do menor preço, agora avisa quando sai mais barato com cupom, com gift card ou no mercado cinza.",
-    "**Um jogo só:** edições que só mudam de aparelho, como Pocket Edition e Console Edition, aparecem juntas, com os preços de PC, PlayStation e Xbox lado a lado.",
-    "**Cupons da Nuuvem:** o app também encontra os cupons anunciados só na página inicial da loja, inclusive os que valem para gift cards.",
-    "**Nuuvem:** o produto de Xbox não se mistura mais com o de PC quando os dois têm o mesmo nome.",
-    "**Capas:** quando a Steam troca a imagem de um jogo, a lista de desejos, a Vitrine e os jogos grátis buscam a nova sozinhos."
+    "**Gift card:** a economia que aparece na sugestão agora também aparece na página do jogo, no PlayStation, no Nintendo e no Xbox, com o valor do cartão e o saldo que sobra.",
+    "**Um jogo só:** jogos vendidos com um nome no PC e outro nos consoles, como Final Fantasy XV (Windows Edition e Royal Edition), aparecem juntos, com as edições e DLCs de todos os aparelhos.",
+    "**Lista de desejos e Vitrine:** ao pôr um desses jogos, os preços de todos os aparelhos vêm juntos.",
+    "**Mercado cinza no Windows:** o app não usa mais dados antigos guardados do AllKeyShop, que podiam travar a consulta."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.24.2.gz",
-    "tamanho": 1555485,
-    "sha256": "f33bd576ca0074d02b910818f6f32faf76e2db166c14d0e0b97a014aca3754b9"
+    "arquivo": "Quick_Save_Windows_5.24.3.gz",
+    "tamanho": 1557975,
+    "sha256": "4040645d5505b0d4e2304a72f8c053d3fdafcbe87d8e45ef07fc18e20498df21"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.24.2.apk",
-    "tamanho": 1462980,
-    "sha256": "244e9782097532274bc4743134565c8c19e060c50be3dc8bdc89f86fc4ea6d36"
+    "arquivo": "Quick_Save_Android_5.24.3.apk",
+    "tamanho": 1467076,
+    "sha256": "708fb599a69e0b2ca9c1f4ab8cf15837d1419499d40d61457b753fb49328293a"
   }
 }
