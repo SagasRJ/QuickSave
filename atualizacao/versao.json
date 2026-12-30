@@ -1,24 +1,22 @@
 {
   "formato": 1,
-  "versao": "5.23.8",
+  "versao": "5.23.9",
   "data": "2026-12-29",
   "mudou": [
-    "**Busca:** encontra o jogo com ou sem espaço no nome, como megaman 11, dragonball ou bio shock.",
-    "**Edições:** o nome do jogo repetido em japonês ou em outro alfabeto não aparece mais como se fosse outra edição.",
-    "**Cupons:** os códigos ficam atrás do botão Mostrar cupons disponíveis, e o botão de copiar ficou menor.",
-    "**Preço XP e com cupom:** no cartão do PC, o valor usa a cor do preço principal. O aviso explica que é preciso estar com a conta logada e ter nível Bronze ou maior.",
-    "**Humble Choice:** corrigida a leitura do cupom anunciado, e o botão abre a página inicial da Humble Bundle.",
-    "**Difmark:** as ofertas voltam a aparecer no mercado cinza, com aviso de cartão internacional e taxas."
+    "**Mercado cinza:** quando a key de um revendedor está mais barata que a loja oficial, o valor aparece também no topo, com o aviso do que é esse tipo de site.",
+    "**GamersGate:** entraram sete cupons de criadores de conteúdo, de 10%.",
+    "**Muitos cupons:** ficam agrupados pelo desconto e em colunas, para a lista não ficar comprida.",
+    "**Copiar cupom:** o botão menor virou o padrão em todo o app e em todos os visuais."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.23.8.gz",
-    "tamanho": 1527261,
-    "sha256": "07992ea78724bfe78da9fe614aa510a3409e6def6f8046820a817f60fb4d247b"
+    "arquivo": "Quick_Save_Windows_5.23.9.gz",
+    "tamanho": 1528547,
+    "sha256": "5277729e3086bc6e0aa6fc0bceaa84014952ef4361bacd73e7ccb26ec7d79ad0"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.23.8.apk",
+    "arquivo": "Quick_Save_Android_5.23.9.apk",
     "tamanho": 1446596,
-    "sha256": "d30f9b0b94b803122a6f0ee7989c41f2547dd34fa37b99e7cab6561290077352"
+    "sha256": "22ce6909e59a31a7c3fa2c0169eaad43588e078655c09fb53b4b2dd82bfabfc7"
   }
 }

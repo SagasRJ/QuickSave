@@ -20,6 +20,41 @@
         "cod": "QUANTOQUEVAICUSTAR",
         "pct": 10,
         "geral": true
+      },
+      {
+        "cod": "CasadoTambemJoga",
+        "pct": 10,
+        "geral": true
+      },
+      {
+        "cod": "DIEGUERA10",
+        "pct": 10,
+        "geral": true
+      },
+      {
+        "cod": "MAISGAMES10",
+        "pct": 10,
+        "geral": true
+      },
+      {
+        "cod": "EUVIMBARGANHAR",
+        "pct": 10,
+        "geral": true
+      },
+      {
+        "cod": "GAMEPLAYTONY10",
+        "pct": 10,
+        "geral": true
+      },
+      {
+        "cod": "Gambarine10",
+        "pct": 10,
+        "geral": true
+      },
+      {
+        "cod": "MAICOLA10",
+        "pct": 10,
+        "geral": true
       }
     ],
     "GameBillet": [
