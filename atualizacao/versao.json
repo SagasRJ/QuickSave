@@ -1,22 +1,21 @@
 {
   "formato": 1,
-  "versao": "5.24.3",
+  "versao": "5.24.4",
   "data": "2026-12-30",
   "mudou": [
-    "**Gift card:** a economia que aparece na sugestão agora também aparece na página do jogo, no PlayStation, no Nintendo e no Xbox, com o valor do cartão e o saldo que sobra.",
-    "**Um jogo só:** jogos vendidos com um nome no PC e outro nos consoles, como Final Fantasy XV (Windows Edition e Royal Edition), aparecem juntos, com as edições e DLCs de todos os aparelhos.",
-    "**Lista de desejos e Vitrine:** ao pôr um desses jogos, os preços de todos os aparelhos vêm juntos.",
-    "**Mercado cinza no Windows:** o app não usa mais dados antigos guardados do AllKeyShop, que podiam travar a consulta."
+    "**Jogo fora de venda não é mais mostrado como grátis.** Acontecia quando a loja mantinha a página de um jogo que parou de vender, como Final Fantasy XV no Xbox.",
+    "**Gift card no preço principal:** no alto da página do jogo, o app avisa quando pagar com gift card sai mais barato, no PlayStation, no Nintendo e no Xbox.",
+    "**Vitrine:** a lista dos jogos escolhidos mostra o preço em todas as suas plataformas, como na apresentação."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.24.3.gz",
-    "tamanho": 1557975,
-    "sha256": "4040645d5505b0d4e2304a72f8c053d3fdafcbe87d8e45ef07fc18e20498df21"
+    "arquivo": "Quick_Save_Windows_5.24.4.gz",
+    "tamanho": 1559207,
+    "sha256": "fed9958b71325ffc306737d12c969d1543db4acc9d8222d6784237f4808f7db1"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.24.3.apk",
+    "arquivo": "Quick_Save_Android_5.24.4.apk",
     "tamanho": 1467076,
-    "sha256": "708fb599a69e0b2ca9c1f4ab8cf15837d1419499d40d61457b753fb49328293a"
+    "sha256": "1aa643273faa723d74f5f0a8dd7e48b67c8e11b77242e9467a711d422cd713da"
   }
 }
