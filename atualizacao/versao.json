@@ -1,21 +1,20 @@
 {
   "formato": 1,
-  "versao": "5.24.4",
+  "versao": "5.24.5",
   "data": "2026-12-30",
   "mudou": [
-    "**Jogo fora de venda não é mais mostrado como grátis.** Acontecia quando a loja mantinha a página de um jogo que parou de vender, como Final Fantasy XV no Xbox.",
-    "**Gift card no preço principal:** no alto da página do jogo, o app avisa quando pagar com gift card sai mais barato, no PlayStation, no Nintendo e no Xbox.",
-    "**Vitrine:** a lista dos jogos escolhidos mostra o preço em todas as suas plataformas, como na apresentação."
+    "**Gift card na lista de plataformas:** no alto da página do jogo, embaixo do preço do PlayStation, do Nintendo e do Xbox, o app mostra quanto o jogo sai com gift card, mesmo quando o mais barato é outra plataforma.",
+    "**Busca sem travar:** escrever o nome do jogo depressa não deixa mais as letras atrasadas na tela."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.24.4.gz",
-    "tamanho": 1559207,
-    "sha256": "fed9958b71325ffc306737d12c969d1543db4acc9d8222d6784237f4808f7db1"
+    "arquivo": "Quick_Save_Windows_5.24.5.gz",
+    "tamanho": 1559997,
+    "sha256": "370e87d293a954ac0bfcf90546e5990b7495e006ffaa78b17183fcc00a925717"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.24.4.apk",
+    "arquivo": "Quick_Save_Android_5.24.5.apk",
     "tamanho": 1467076,
-    "sha256": "1aa643273faa723d74f5f0a8dd7e48b67c8e11b77242e9467a711d422cd713da"
+    "sha256": "ce2f985a94335aab10e2d7e445afb69e6a8833730da60b5c87c9ede0d0746f3f"
   }
 }
