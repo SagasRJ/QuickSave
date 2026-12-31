@@ -1,21 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.25.1",
-  "data": "2026-12-30",
+  "versao": "5.25.2",
+  "data": "2026-12-31",
   "mudou": [
-    "**Celular:** as abas não ficam mais escondidas fora da tela. Quando não cabem, viram botões com ícone e nome.",
-    "**Celular:** as plataformas cabem todas numa fileira só.",
-    "**Celular:** as janelas usam a largura toda da tela."
+    "**Plataformas:** a fileira tem agora o mesmo desenho em todas as telas e em todos os visuais, igual à do Player's Vault."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.25.1.gz",
-    "tamanho": 1589613,
-    "sha256": "528f7925c4225ca96ac898e766850038d054dde476ef4780f3db48eb610c1456"
+    "arquivo": "Quick_Save_Windows_5.25.2.gz",
+    "tamanho": 1590563,
+    "sha256": "faa928f6e959de5e4c2f085318cc53dff9ade0a91812f1a7a8f57630144bd33f"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.25.1.apk",
+    "arquivo": "Quick_Save_Android_5.25.2.apk",
     "tamanho": 1487678,
-    "sha256": "aebbc9e3b2ef1c364fa6c488749976bf7817b44759037286f20a25dc31724031"
+    "sha256": "7f8e1882a02774d66348f15e33d954599eea551716399ae85f7af241db54221c"
   }
 }
