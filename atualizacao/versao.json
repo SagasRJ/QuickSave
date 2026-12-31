@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.26.4",
+  "versao": "5.26.5",
   "data": "2026-12-31",
   "mudou": [
+    "**Você já tem este jogo:** o aviso agora aparece também nos jogos que tinham ficado de fora, diz todas as lojas e avisa quando você tem outra versão, como a remasterizada.",
+    "5.26.4 2026-12-31",
     "**Edições:** o mesmo jogo no Xbox One e no Series não aparece mais como edições diferentes.",
     "**Cupons:** numa internet fraca, os cupons de criadores que não carregam são procurados de novo logo depois.",
     "**Você já tem este jogo:** em Ajustes, Sua conta, o app diz se leu a sua biblioteca e quantos jogos achou. O aviso agora vale também para os jogos em que você mexeu no Player's Vault, e diz quando você também joga pela assinatura.",
@@ -19,13 +21,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.26.4.gz",
-    "tamanho": 1596246,
-    "sha256": "28198739fb31f4710b51895324ab2892343595abec57493be37321ce29ea74d1"
+    "arquivo": "Quick_Save_Windows_5.26.5.gz",
+    "tamanho": 1596757,
+    "sha256": "43ce0c159f3d0f11d1080aacc5c331017fcf5615fd04c3e59032c98a55775998"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.26.4.apk",
+    "arquivo": "Quick_Save_Android_5.26.5.apk",
     "tamanho": 1491774,
-    "sha256": "14e8201f1039fda6c3a910f96dc5efd7351c47bf71236c8279af511f4f79dfa8"
+    "sha256": "30a4f25f114b353f4dfed41d1290bfef6ab608ec5201041aa19e7d6a9731986f"
   }
 }
