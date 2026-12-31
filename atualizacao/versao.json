@@ -1,19 +1,19 @@
 {
   "formato": 1,
-  "versao": "5.25.2",
+  "versao": "5.25.3",
   "data": "2026-12-31",
   "mudou": [
-    "**Plataformas:** a fileira tem agora o mesmo desenho em todas as telas e em todos os visuais, igual à do Player's Vault."
+    "**Plataformas:** no computador, os botões ficaram maiores, e o do Xbox agora mostra um controle."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.25.2.gz",
-    "tamanho": 1590563,
-    "sha256": "faa928f6e959de5e4c2f085318cc53dff9ade0a91812f1a7a8f57630144bd33f"
+    "arquivo": "Quick_Save_Windows_5.25.3.gz",
+    "tamanho": 1590799,
+    "sha256": "5b0c21775cfedc94f7dc63cc74584e9346207283be5194042f4b8b96a7403d7e"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.25.2.apk",
+    "arquivo": "Quick_Save_Android_5.25.3.apk",
     "tamanho": 1487678,
-    "sha256": "7f8e1882a02774d66348f15e33d954599eea551716399ae85f7af241db54221c"
+    "sha256": "6eacbd6f9be98929af12767cd635ec4201455741cd1cc864cddd4939dca39db8"
   }
 }
