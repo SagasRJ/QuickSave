@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.27.0",
+  "versao": "5.27.1",
   "data": "2026-12-31",
   "mudou": [
+    "**No navegador:** o fim da tela inicial também tem o link para usar o Quick Save no navegador.",
+    "5.27.0 2026-12-31",
     "**No navegador:** em Ajustes, um botão abre o Quick Save no navegador, sem instalar nada, e outro copia o link.",
     "5.26.5 2026-12-31",
     "**Você já tem este jogo:** o aviso agora aparece também nos jogos que tinham ficado de fora, diz todas as lojas e avisa quando você tem outra versão, como a remasterizada.",
@@ -23,13 +25,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.27.0.gz",
-    "tamanho": 1597044,
-    "sha256": "74fb45f99fe8affdb2f93d45fb6a6ca8e7302ad61c076e28cfb9df12028a41f3"
+    "arquivo": "Quick_Save_Windows_5.27.1.gz",
+    "tamanho": 1597095,
+    "sha256": "95482b099ab6390853943796f66641eb61bf5e13dded767db82864e02ee79180"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.27.0.apk",
+    "arquivo": "Quick_Save_Android_5.27.1.apk",
     "tamanho": 1495870,
-    "sha256": "528b27ff01010d4b6fb2794bd75038518afaaa38a63526c6679425322fb47e44"
+    "sha256": "96e91f6303ca23efcdbcd8e5e3bc11f2b28e2cc6a714dfc5d0d599651e518545"
   }
 }
