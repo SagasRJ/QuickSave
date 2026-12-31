@@ -1,21 +1,23 @@
 {
   "formato": 1,
-  "versao": "5.26.0",
+  "versao": "5.26.1",
   "data": "2026-12-31",
   "mudou": [
+    "**Keys antigas:** o que uma key antiga ativa agora vem dentro do app, sem depender de uma lista na internet.",
+    "5.26.0 2026-12-31",
     "**Você já tem este jogo:** conectado à sua conta, o app avisa na busca, na página do jogo e na lista de desejos quando o jogo já está na sua biblioteca do Player's Vault, e diz onde. Dá para desligar em Ajustes, Sua conta.",
     "5.25.3 2026-12-31",
     "**Plataformas:** no computador, os botões ficaram maiores, e o do Xbox agora mostra um controle."
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.26.0.gz",
-    "tamanho": 1593190,
-    "sha256": "747d9fb1c1b80d2b4b555d8c16ab429bf05459520da13d2d7c9a051f3aa526e0"
+    "arquivo": "Quick_Save_Windows_5.26.1.gz",
+    "tamanho": 1592898,
+    "sha256": "cbb592708fb7b9f4b69396c283d1aacfa41b2615d961f77d442d0058ffdcda08"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.26.0.apk",
+    "arquivo": "Quick_Save_Android_5.26.1.apk",
     "tamanho": 1491774,
-    "sha256": "c0cd2ed1cf8580d4fabe99a7dd0507611843982096c4366aecaa56c84d69d964"
+    "sha256": "947c2f9995471e769af1ffb758c6e7036ae223f4e3b42bf49a97b7a7a628c68e"
   }
 }
