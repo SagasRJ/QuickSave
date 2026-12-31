@@ -1,8 +1,12 @@
 {
   "formato": 1,
-  "versao": "5.26.3",
+  "versao": "5.26.4",
   "data": "2026-12-31",
   "mudou": [
+    "**Edições:** o mesmo jogo no Xbox One e no Series não aparece mais como edições diferentes.",
+    "**Cupons:** numa internet fraca, os cupons de criadores que não carregam são procurados de novo logo depois.",
+    "**Você já tem este jogo:** em Ajustes, Sua conta, o app diz se leu a sua biblioteca e quantos jogos achou. O aviso agora vale também para os jogos em que você mexeu no Player's Vault, e diz quando você também joga pela assinatura.",
+    "5.26.3 2026-12-31",
     "**Busca:** quando uma loja não responde, o app tenta de novo e avisa qual foi, em vez de dizer que não achou o jogo.",
     "5.26.2 2026-12-31",
     "**Cupons:** agora se atualizam sozinhos. Os de criadores aparecem enquanto o criador divulga, e os outros, só no jogo em que há sinal de que a loja aceita.",
@@ -15,13 +19,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.26.3.gz",
-    "tamanho": 1594409,
-    "sha256": "61d3b14d1a35eb31b15f6cc54052343c7517a5cecac76b8afd8cff9fa14ef3f8"
+    "arquivo": "Quick_Save_Windows_5.26.4.gz",
+    "tamanho": 1596246,
+    "sha256": "28198739fb31f4710b51895324ab2892343595abec57493be37321ce29ea74d1"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.26.3.apk",
+    "arquivo": "Quick_Save_Android_5.26.4.apk",
     "tamanho": 1491774,
-    "sha256": "f4c60b9304e8b80f06dc6dcc30d02000a2309ba94994898e66c4cd741823cc37"
+    "sha256": "14e8201f1039fda6c3a910f96dc5efd7351c47bf71236c8279af511f4f79dfa8"
   }
 }
