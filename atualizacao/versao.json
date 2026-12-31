@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.26.1",
+  "versao": "5.26.2",
   "data": "2026-12-31",
   "mudou": [
+    "**Cupons:** agora se atualizam sozinhos. Os de criadores aparecem enquanto o criador divulga, e os outros, só no jogo em que há sinal de que a loja aceita.",
+    "5.26.1 2026-12-31",
     "**Keys antigas:** o que uma key antiga ativa agora vem dentro do app, sem depender de uma lista na internet.",
     "5.26.0 2026-12-31",
     "**Você já tem este jogo:** conectado à sua conta, o app avisa na busca, na página do jogo e na lista de desejos quando o jogo já está na sua biblioteca do Player's Vault, e diz onde. Dá para desligar em Ajustes, Sua conta.",
@@ -11,13 +13,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.26.1.gz",
-    "tamanho": 1592898,
-    "sha256": "cbb592708fb7b9f4b69396c283d1aacfa41b2615d961f77d442d0058ffdcda08"
+    "arquivo": "Quick_Save_Windows_5.26.2.gz",
+    "tamanho": 1593927,
+    "sha256": "981ac860dea67151f239c240ba9a0e0bd73b059845a765c14504bd758f1d1b8e"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.26.1.apk",
+    "arquivo": "Quick_Save_Android_5.26.2.apk",
     "tamanho": 1491774,
-    "sha256": "947c2f9995471e769af1ffb758c6e7036ae223f4e3b42bf49a97b7a7a628c68e"
+    "sha256": "a093a50f23171d16776b2ad46543ebb26146c108c22a5eb32fe075b93a9ef92f"
   }
 }
