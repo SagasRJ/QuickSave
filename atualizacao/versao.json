@@ -1,8 +1,12 @@
 {
   "formato": 1,
-  "versao": "5.27.1",
+  "versao": "5.28.0",
   "data": "2026-12-31",
   "mudou": [
+    "**No navegador:** o link para usar o Quick Save no navegador agora fica numa faixa fina no pé da janela, em todas as abas. O × esconde a faixa até você abrir o app de novo.",
+    "**Página do jogo:** abrir um jogo antes de todas as lojas responderem não mostra mais a versão nova no lugar do jogo.",
+    "**Leitura:** no celular, o texto sobre a capa ficou legível também em capas claras.",
+    "5.27.1 2026-12-31",
     "**No navegador:** o fim da tela inicial também tem o link para usar o Quick Save no navegador.",
     "5.27.0 2026-12-31",
     "**No navegador:** em Ajustes, um botão abre o Quick Save no navegador, sem instalar nada, e outro copia o link.",
@@ -25,13 +29,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.27.1.gz",
-    "tamanho": 1597095,
-    "sha256": "95482b099ab6390853943796f66641eb61bf5e13dded767db82864e02ee79180"
+    "arquivo": "Quick_Save_Windows_5.28.0.gz",
+    "tamanho": 1599597,
+    "sha256": "6c3057bee0c4f488187e1fc58fa7a7273bd2a513e989940b8af381dfe1208c42"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.27.1.apk",
-    "tamanho": 1495870,
-    "sha256": "96e91f6303ca23efcdbcd8e5e3bc11f2b28e2cc6a714dfc5d0d599651e518545"
+    "arquivo": "Quick_Save_Android_5.28.0.apk",
+    "tamanho": 1495931,
+    "sha256": "f1f1626e399286c1f77747905e5fd6b840d3392b0940b5110b60227c5b324261"
   }
 }
