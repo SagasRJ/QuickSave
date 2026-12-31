@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.26.2",
+  "versao": "5.26.3",
   "data": "2026-12-31",
   "mudou": [
+    "**Busca:** quando uma loja não responde, o app tenta de novo e avisa qual foi, em vez de dizer que não achou o jogo.",
+    "5.26.2 2026-12-31",
     "**Cupons:** agora se atualizam sozinhos. Os de criadores aparecem enquanto o criador divulga, e os outros, só no jogo em que há sinal de que a loja aceita.",
     "5.26.1 2026-12-31",
     "**Keys antigas:** o que uma key antiga ativa agora vem dentro do app, sem depender de uma lista na internet.",
@@ -13,13 +15,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.26.2.gz",
-    "tamanho": 1593927,
-    "sha256": "981ac860dea67151f239c240ba9a0e0bd73b059845a765c14504bd758f1d1b8e"
+    "arquivo": "Quick_Save_Windows_5.26.3.gz",
+    "tamanho": 1594409,
+    "sha256": "61d3b14d1a35eb31b15f6cc54052343c7517a5cecac76b8afd8cff9fa14ef3f8"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.26.2.apk",
+    "arquivo": "Quick_Save_Android_5.26.3.apk",
     "tamanho": 1491774,
-    "sha256": "a093a50f23171d16776b2ad46543ebb26146c108c22a5eb32fe075b93a9ef92f"
+    "sha256": "f4c60b9304e8b80f06dc6dcc30d02000a2309ba94994898e66c4cd741823cc37"
   }
 }
