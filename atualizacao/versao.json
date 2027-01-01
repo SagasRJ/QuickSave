@@ -1,8 +1,17 @@
 {
   "formato": 1,
-  "versao": "5.28.0",
-  "data": "2026-12-31",
+  "versao": "5.28.1",
+  "data": "2027-01-01",
   "mudou": [
+    "**Capas:** nos visuais Cartaz, Cordel, Medieval, Revista, Cyberpunk e Fliperama, a capa do jogo aparece sem cortar os lados.",
+    "**De graça agora:** a caixa no topo da página do jogo segue as cores do visual.",
+    "**Preço com cupom:** não some mais ao trocar de visual com um jogo aberto.",
+    "**Epic Games:** os links vão direto à página do jogo.",
+    "**Lançamento:** jogo que já saiu num console não aparece mais como \"ainda não lançado\" por causa de uma versão anunciada para outro da mesma família.",
+    "**Busca:** pacotes de idioma e moedas de jogo aparecem como extras, e pacotes com o jogo dentro, como edição.",
+    "**Achados:** quando o recorde de preço é só num console, o cartão diz em qual.",
+    "**Celular:** a bolsinha das capas voltou para o meio do círculo.",
+    "5.28.0 2026-12-31",
     "**No navegador:** o link para usar o Quick Save no navegador agora fica numa faixa fina no pé da janela, em todas as abas. O × esconde a faixa até você abrir o app de novo.",
     "**Página do jogo:** abrir um jogo antes de todas as lojas responderem não mostra mais a versão nova no lugar do jogo.",
     "**Leitura:** no celular, o texto sobre a capa ficou legível também em capas claras.",
@@ -29,13 +38,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.28.0.gz",
-    "tamanho": 1599597,
-    "sha256": "6c3057bee0c4f488187e1fc58fa7a7273bd2a513e989940b8af381dfe1208c42"
+    "arquivo": "Quick_Save_Windows_5.28.1.gz",
+    "tamanho": 1601334,
+    "sha256": "e72246600435757f20aa8a772d9c1790b5ad3c4fb40ae487723517d4db95e130"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.28.0.apk",
+    "arquivo": "Quick_Save_Android_5.28.1.apk",
     "tamanho": 1495931,
-    "sha256": "f1f1626e399286c1f77747905e5fd6b840d3392b0940b5110b60227c5b324261"
+    "sha256": "0a69018d9fe7713e32fb6f357c7358634173318d99d51641ff6716f961b917ec"
   }
 }
