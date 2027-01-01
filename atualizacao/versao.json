@@ -1,8 +1,11 @@
 {
   "formato": 1,
-  "versao": "5.30.3",
+  "versao": "5.31.0",
   "data": "2027-01-01",
   "mudou": [
+    "**Lojas:** quando uma loja bloqueia o acesso por um tempo, o app para de consultá-la por um dia, diz qual foi e, se tiver, mostra o último preço com a data. As outras lojas continuam funcionando.",
+    "**Ubisoft Store:** o preço da loja brasileira aparece na página do jogo, com o cupom que ela estiver anunciando. O app calcula o desconto ou diz quanto falta no carrinho.",
+    "5.30.3 2027-01-01",
     "**Busca:** nomes parecidos só por acaso não tiram mais o lugar de um pacote do jogo que você procura.",
     "5.30.2 2027-01-01",
     "**Busca:** a lista não muda mais conforme a loja que responde primeiro. Nenhum pacote fica de fora, e uma DLC com nome em português numa loja e em inglês em outra aparece uma vez só.",
@@ -60,13 +63,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.30.3.gz",
-    "tamanho": 1614367,
-    "sha256": "72a661cb60b6f9086c0ff5d400676c47f77588b870d9038101226bc65c65a8a6"
+    "arquivo": "Quick_Save_Windows_5.31.0.gz",
+    "tamanho": 1623732,
+    "sha256": "9eef7a76a3f3d0086db7aea2eb2daab683705d8b28664e1f5a2e95ceb216fd98"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.30.3.apk",
-    "tamanho": 1508344,
-    "sha256": "23e2d4f57ec87b3f664ccef3cd8951ee28e08ce88eef679134e456c7cfe590d9"
+    "arquivo": "Quick_Save_Android_5.31.0.apk",
+    "tamanho": 1512440,
+    "sha256": "050638bc4215d26921300c387965da5d1a1987a423fad66688af2c3fea7b4e04"
   }
 }
