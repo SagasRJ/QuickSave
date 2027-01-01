@@ -1,8 +1,12 @@
 {
   "formato": 1,
-  "versao": "5.29.3",
+  "versao": "5.30.0",
   "data": "2027-01-01",
   "mudou": [
+    "**Conta:** dá para cadastrar um e-mail, se quiser, e com ele recuperar o nome da conta e criar outra senha sem perder nada. Fica em Ajustes, Sua conta.",
+    "**Conta:** se a senha mudar em outro aparelho, o app avisa que parou de sincronizar e mostra o botão Entrar de novo.",
+    "**Busca:** os pacotes de jogos também são os mesmos, com hífen, com espaço ou tudo junto.",
+    "5.29.3 2027-01-01",
     "**Busca:** com hífen, com espaço ou tudo junto, a lista é a mesma, também nos pacotes.",
     "**Edições:** quando o jogo não é vendido num aparelho, mas uma edição dele é, o cartão diz qual e por quanto, em vez de N/A.",
     "5.29.2 2027-01-01",
@@ -50,13 +54,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.29.3.gz",
-    "tamanho": 1605916,
-    "sha256": "3f09986cd431be1e53b2cbcccd84a6397713e2ea4d3276f6d8ececf1a89e0390"
+    "arquivo": "Quick_Save_Windows_5.30.0.gz",
+    "tamanho": 1612519,
+    "sha256": "8afada3b1caab7c1d669a2e9f3c35229d5bf598fbc6a02bc55c64108d6343832"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.29.3.apk",
-    "tamanho": 1500152,
-    "sha256": "54ba7e2c2408075c7b48f300880fa4341e3e5ae757f214d42d42bf2b54366da6"
+    "arquivo": "Quick_Save_Android_5.30.0.apk",
+    "tamanho": 1504248,
+    "sha256": "ae8c94bafabc719cbcfc4e6a11e6ad068709bf76840a4d61f0a71348117bc6c0"
   }
 }
