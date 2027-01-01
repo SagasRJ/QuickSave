@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.30.1",
+  "versao": "5.30.2",
   "data": "2027-01-01",
   "mudou": [
+    "**Busca:** a lista não muda mais conforme a loja que responde primeiro. Nenhum pacote fica de fora, e uma DLC com nome em português numa loja e em inglês em outra aparece uma vez só.",
+    "5.30.1 2027-01-01",
     "**Busca:** com hífen, com espaço ou tudo junto, a lista agora é a mesma também nos jogos antigos que só aparecem em lojas de keys.",
     "5.30.0 2027-01-01",
     "**Conta:** dá para cadastrar um e-mail, se quiser, e com ele recuperar o nome da conta e criar outra senha sem perder nada. Fica em Ajustes, Sua conta.",
@@ -56,13 +58,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.30.1.gz",
-    "tamanho": 1613144,
-    "sha256": "25f1cf87f60bfd261c07542b3323192ce854b53bdc89d8e15aeda759ed6dd03a"
+    "arquivo": "Quick_Save_Windows_5.30.2.gz",
+    "tamanho": 1613949,
+    "sha256": "f1d5fc7a953dee3d64c11357bcd41ae153ba6fe86dd5843a6e888d4908b15e14"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.30.1.apk",
-    "tamanho": 1504248,
-    "sha256": "0f89254d0522642064ca0796d6b0f7e1c7324484d5a1fc0e05adf155af2ffeb6"
+    "arquivo": "Quick_Save_Android_5.30.2.apk",
+    "tamanho": 1508344,
+    "sha256": "b6c1f013e9f10bf89236d094b3aab103130bcc1bf4bef9f0eb980763ad2d441a"
   }
 }
