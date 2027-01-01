@@ -1,8 +1,11 @@
 {
   "formato": 1,
-  "versao": "5.31.1",
+  "versao": "5.32.0",
   "data": "2027-01-01",
   "mudou": [
+    "**Preço com cupom no topo:** quando um console parece o mais barato, mas o PC pode sair por menos com cupom, o alto da página avisa e leva até o cupom. Vale também para o preço XP e para o gift card de outro console.",
+    "**Lista de plataformas no topo:** a linha do PC mostra o preço com cupom. No celular, os preços da lista não ficam mais gigantes em alguns visuais.",
+    "5.31.1 2027-01-01",
     "**Jogo aberto por link:** ao abrir um jogo por link, ou pelo Player's Vault, com o Quick Save ainda fechado, a página não fica mais sem preço.",
     "5.31.0 2027-01-01",
     "**Lojas:** quando uma loja bloqueia o acesso por um tempo, o app para de consultá-la por um dia, diz qual foi e, se tiver, mostra o último preço com a data. As outras lojas continuam funcionando.",
@@ -65,13 +68,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.31.1.gz",
-    "tamanho": 1623898,
-    "sha256": "9ca0ec90c5841e3afc8fd86c74b83804ee27dfa2409f6e515e166b1015d41764"
+    "arquivo": "Quick_Save_Windows_5.32.0.gz",
+    "tamanho": 1625092,
+    "sha256": "bf70a7ecef19ee6f8b1ff0f7cf40cf353915b8884375a1cc8b159b0dc0e96590"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.31.1.apk",
-    "tamanho": 1512440,
-    "sha256": "80c40ef1b90d7fe2c1f183bbde788b766a0ebeb215a8136a060349ae27b0da7c"
+    "arquivo": "Quick_Save_Android_5.32.0.apk",
+    "tamanho": 1516536,
+    "sha256": "11510618cb8fd4cda64b335a02eb0cfdd7ad655823920d1d3bcb2422995ee41c"
   }
 }
