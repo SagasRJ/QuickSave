@@ -1,8 +1,11 @@
 {
   "formato": 1,
-  "versao": "5.29.0",
+  "versao": "5.29.1",
   "data": "2027-01-01",
   "mudou": [
+    "**Visual Tabela:** no celular e em janelas estreitas, todos os preços cabem na tela, sem arrastar para o lado.",
+    "**Abas:** ao abrir o app, Buscar já aparece marcada.",
+    "5.29.0 2027-01-01",
     "**Botões mais limpos:** o que você está vendo são nomes com um traço embaixo; o desenho de botão ficou só para o que faz algo.",
     "**Filtrar:** preço, desconto e preferências dos Achados, e os filtros de gift cards e assinaturas, ficam num lugar só, com a quantidade de filtros ligados. No celular, sobe do pé da tela.",
     "**Limpar filtros:** tem Desfazer, que devolve também as preferências guardadas.",
@@ -42,13 +45,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.29.0.gz",
-    "tamanho": 1604168,
-    "sha256": "6116451d40abdf4e500dd3d59fb63a130766435570cf9935fe603ddf7992f75c"
+    "arquivo": "Quick_Save_Windows_5.29.1.gz",
+    "tamanho": 1604577,
+    "sha256": "581cb23be17359974528403c26a2d6b9cc5275401ab10470109b13952426dea1"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.29.0.apk",
+    "arquivo": "Quick_Save_Android_5.29.1.apk",
     "tamanho": 1500152,
-    "sha256": "6dd3ad0c88fa9a00602fe2005166de21adcb6e36edaaa60fe5e6021ce81aae21"
+    "sha256": "0c84848371951f795884ae6c062ecfb5ed48574a5fe7508906bf6a176af0fe24"
   }
 }
