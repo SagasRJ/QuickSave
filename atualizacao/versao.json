@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.29.1",
+  "versao": "5.29.2",
   "data": "2027-01-01",
   "mudou": [
+    "**Busca:** tanto faz escrever com hífen, com espaço ou tudo junto: X-COM, X COM e XCOM acham os jogos das duas grafias. Vale para qualquer nome.",
+    "5.29.1 2027-01-01",
     "**Visual Tabela:** no celular e em janelas estreitas, todos os preços cabem na tela, sem arrastar para o lado.",
     "**Abas:** ao abrir o app, Buscar já aparece marcada.",
     "5.29.0 2027-01-01",
@@ -45,13 +47,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.29.1.gz",
-    "tamanho": 1604577,
-    "sha256": "581cb23be17359974528403c26a2d6b9cc5275401ab10470109b13952426dea1"
+    "arquivo": "Quick_Save_Windows_5.29.2.gz",
+    "tamanho": 1605799,
+    "sha256": "0327bd425c7ac7ad8092f3fb0623f7ea430929c791779acd59a4d046c6c195f1"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.29.1.apk",
+    "arquivo": "Quick_Save_Android_5.29.2.apk",
     "tamanho": 1500152,
-    "sha256": "0c84848371951f795884ae6c062ecfb5ed48574a5fe7508906bf6a176af0fe24"
+    "sha256": "c9acb983ae4ea22a5112bf77f1c22474bc2d744e5e298ffb31125c721168391b"
   }
 }
