@@ -1,8 +1,11 @@
 {
   "formato": 1,
-  "versao": "5.29.2",
+  "versao": "5.29.3",
   "data": "2027-01-01",
   "mudou": [
+    "**Busca:** com hífen, com espaço ou tudo junto, a lista é a mesma, também nos pacotes.",
+    "**Edições:** quando o jogo não é vendido num aparelho, mas uma edição dele é, o cartão diz qual e por quanto, em vez de N/A.",
+    "5.29.2 2027-01-01",
     "**Busca:** tanto faz escrever com hífen, com espaço ou tudo junto: X-COM, X COM e XCOM acham os jogos das duas grafias. Vale para qualquer nome.",
     "5.29.1 2027-01-01",
     "**Visual Tabela:** no celular e em janelas estreitas, todos os preços cabem na tela, sem arrastar para o lado.",
@@ -47,13 +50,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.29.2.gz",
-    "tamanho": 1605799,
-    "sha256": "0327bd425c7ac7ad8092f3fb0623f7ea430929c791779acd59a4d046c6c195f1"
+    "arquivo": "Quick_Save_Windows_5.29.3.gz",
+    "tamanho": 1605916,
+    "sha256": "3f09986cd431be1e53b2cbcccd84a6397713e2ea4d3276f6d8ececf1a89e0390"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.29.2.apk",
+    "arquivo": "Quick_Save_Android_5.29.3.apk",
     "tamanho": 1500152,
-    "sha256": "c9acb983ae4ea22a5112bf77f1c22474bc2d744e5e298ffb31125c721168391b"
+    "sha256": "54ba7e2c2408075c7b48f300880fa4341e3e5ae757f214d42d42bf2b54366da6"
   }
 }
