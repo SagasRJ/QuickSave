@@ -1,8 +1,12 @@
 {
   "formato": 1,
-  "versao": "5.28.1",
+  "versao": "5.29.0",
   "data": "2027-01-01",
   "mudou": [
+    "**Botões mais limpos:** o que você está vendo são nomes com um traço embaixo; o desenho de botão ficou só para o que faz algo.",
+    "**Filtrar:** preço, desconto e preferências dos Achados, e os filtros de gift cards e assinaturas, ficam num lugar só, com a quantidade de filtros ligados. No celular, sobe do pé da tela.",
+    "**Limpar filtros:** tem Desfazer, que devolve também as preferências guardadas.",
+    "5.28.1 2027-01-01",
     "**Capas:** nos visuais Cartaz, Cordel, Medieval, Revista, Cyberpunk e Fliperama, a capa do jogo aparece sem cortar os lados.",
     "**De graça agora:** a caixa no topo da página do jogo segue as cores do visual.",
     "**Preço com cupom:** não some mais ao trocar de visual com um jogo aberto.",
@@ -38,13 +42,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.28.1.gz",
-    "tamanho": 1601334,
-    "sha256": "e72246600435757f20aa8a772d9c1790b5ad3c4fb40ae487723517d4db95e130"
+    "arquivo": "Quick_Save_Windows_5.29.0.gz",
+    "tamanho": 1604168,
+    "sha256": "6116451d40abdf4e500dd3d59fb63a130766435570cf9935fe603ddf7992f75c"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.28.1.apk",
-    "tamanho": 1495931,
-    "sha256": "0a69018d9fe7713e32fb6f357c7358634173318d99d51641ff6716f961b917ec"
+    "arquivo": "Quick_Save_Android_5.29.0.apk",
+    "tamanho": 1500152,
+    "sha256": "6dd3ad0c88fa9a00602fe2005166de21adcb6e36edaaa60fe5e6021ce81aae21"
   }
 }
