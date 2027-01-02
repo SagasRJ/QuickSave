@@ -1,8 +1,11 @@
 {
   "formato": 1,
-  "versao": "5.34.1",
+  "versao": "5.35.0",
   "data": "2027-01-02",
   "mudou": [
+    "**Você já tem:** quem usa a mesma conta do Player's Vault agora vê este aviso também em Achados e em Jogos grátis, e pode esconder os jogos que já tem.",
+    "**Lista de desejos:** avisa quando um jogo está numa assinatura, como Game Pass ou PS Plus. E, quando o jogo já está na sua biblioteca, pergunta se você quer tirar da lista. Nada sai sozinho.",
+    "5.34.1 2027-01-02",
     "**Ajustes:** a procura por atualização agora é a primeira coisa da tela.",
     "5.34.0 2027-01-02",
     "**Conferido há quanto tempo:** a página do jogo mostra quando o preço principal foi lido na loja. Se faz mais de uma hora, avisa que pode ter mudado.",
@@ -75,13 +78,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.34.1.gz",
-    "tamanho": 1627549,
-    "sha256": "2336b0f3b4c9f24a87c2951b9b3aa1d486688e9fc52265fcaa1343294ed2e46d"
+    "arquivo": "Quick_Save_Windows_5.35.0.gz",
+    "tamanho": 1629821,
+    "sha256": "52da939651c4a660d8fdb9f5e2b68a8c55030bb7dabf0b5ee65ac27b442462e3"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.34.1.apk",
+    "arquivo": "Quick_Save_Android_5.35.0.apk",
     "tamanho": 1516536,
-    "sha256": "fe69d5e5fc395edbfce05cf758e5287107f9328d3d22dd693818ddec42e4eb21"
+    "sha256": "d925f02dc3042e89edbc20786e48a6564fc240fcc357d74d4c3597424ce4793c"
   }
 }
