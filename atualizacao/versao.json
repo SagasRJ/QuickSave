@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.37.1",
+  "versao": "5.38.0",
   "data": "2027-01-02",
   "mudou": [
+    "**Trocar de aplicativo:** a chave Player's Vault | Quick Save, que já existia no site, agora também fica no alto do aplicativo, no Windows e no Android.",
+    "5.37.1 2027-01-02",
     "**Ver no Player's Vault:** agora é um botão, com o ícone e as cores do Player's Vault.",
     "**Botões:** dá para tocar enquanto os preços ainda estão carregando, como no “Sim, pôr na lista”. Antes, o toque podia se perder a cada loja que respondia.",
     "5.37.0 2027-01-02",
@@ -93,13 +95,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.37.1.gz",
-    "tamanho": 1639113,
-    "sha256": "3c21910b92b0bbf0a43e44093bbad8e7282262f6821171b7ab8639619143125d"
+    "arquivo": "Quick_Save_Windows_5.38.0.gz",
+    "tamanho": 1640430,
+    "sha256": "479f3800ced31de70295587f519a58f38e501412aaf461b9d6f3c0438de32180"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.37.1.apk",
-    "tamanho": 1524728,
-    "sha256": "1ac32bf7ba18aa402568d48d73c0989cf9e7aab7d7ad57cb5613f10a86ef65a2"
+    "arquivo": "Quick_Save_Android_5.38.0.apk",
+    "tamanho": 1524789,
+    "sha256": "f594075de22c0d9f73e5c1bce3e28f82221d3966735112c897f010a3fbd66acc"
   }
 }
