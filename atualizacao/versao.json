@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.35.3",
+  "versao": "5.36.0",
   "data": "2027-01-02",
   "mudou": [
+    "**Lista de desejos:** outro aplicativo, como o Player's Vault, pode mandar um jogo para cá. O Quick Save abre o jogo e pergunta se você quer pôr na lista.",
+    "5.35.3 2027-01-02",
     "**Sua conta:** menos botões e nomes mais claros. Passe o mouse em cima para ver o que cada um faz; no celular, a explicação está em Mais opções.",
     "5.35.2 2027-01-02",
     "**Sugestão de jogo:** não sugere mais os jogos que você já tem na biblioteca. Se você joga por uma assinatura, ela avisa.",
@@ -85,13 +87,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.35.3.gz",
-    "tamanho": 1633233,
-    "sha256": "412b6a09c0b0e6e7a78e04787ff9a5d6e73e4de531b864939e84affcc0b3c995"
+    "arquivo": "Quick_Save_Windows_5.36.0.gz",
+    "tamanho": 1633973,
+    "sha256": "1c8f2e041ae4bf338b628db101acc59dbe9f2db3a0735f05e76b80ef37defd43"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.35.3.apk",
+    "arquivo": "Quick_Save_Android_5.36.0.apk",
     "tamanho": 1520632,
-    "sha256": "558defd84cc7d6f6d7db4922aa3885062bf1c2f8885ddd0c19d32064bffb44b4"
+    "sha256": "d017e8d9d3f2b8e2a565b4bee7f4b26401c9cc10d0abd6e6416822e8e5847289"
   }
 }
