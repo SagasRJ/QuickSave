@@ -1,8 +1,12 @@
 {
   "formato": 1,
-  "versao": "5.38.0",
+  "versao": "5.39.0",
   "data": "2027-01-02",
   "mudou": [
+    "**Guia de início:** quem usa o Quick Save pela primeira vez vê para que serve cada botão. Quem já usa pode abrir o guia em Ajustes, no botão \"Rever o guia do app\".",
+    "**Trocar de aplicativo:** no Windows, ao clicar em Player's Vault no alto da tela, ele aparece no mesmo lugar e tamanho, e o Quick Save some até você voltar. Precisa dos dois programas atualizados.",
+    "**Cupons da GamersGate:** o QUANTOQUEVAICUSTAR, quando está valendo, fica sempre entre os que aparecem sem precisar abrir a lista.",
+    "5.38.0 2027-01-02",
     "**Trocar de aplicativo:** a chave Player's Vault | Quick Save, que já existia no site, agora também fica no alto do aplicativo, no Windows e no Android.",
     "5.37.1 2027-01-02",
     "**Ver no Player's Vault:** agora é um botão, com o ícone e as cores do Player's Vault.",
@@ -95,13 +99,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.38.0.gz",
-    "tamanho": 1640430,
-    "sha256": "479f3800ced31de70295587f519a58f38e501412aaf461b9d6f3c0438de32180"
+    "arquivo": "Quick_Save_Windows_5.39.0.gz",
+    "tamanho": 1649431,
+    "sha256": "41afd79342a23c20e58b49a3b3351f2f5ad1ee9cf04818c6438a48d4893f6cd2"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.38.0.apk",
-    "tamanho": 1524789,
-    "sha256": "f594075de22c0d9f73e5c1bce3e28f82221d3966735112c897f010a3fbd66acc"
+    "arquivo": "Quick_Save_Android_5.39.0.apk",
+    "tamanho": 1528945,
+    "sha256": "7fcb9ab7d40e65cd24dce411f546b7cfb6573a4c906e4b6f9ceea91df64ee758"
   }
 }
