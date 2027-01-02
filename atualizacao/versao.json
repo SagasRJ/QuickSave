@@ -1,8 +1,16 @@
 {
   "formato": 1,
-  "versao": "5.41.0",
+  "versao": "5.42.0",
   "data": "2027-01-02",
   "mudou": [
+    "**Alto da janela igual ao do Player's Vault:** logo, nome, abas, perfil e engrenagem ficam no mesmo lugar nos dois aplicativos. Só a aba aberta ganha cor.",
+    "**Voltar e avançar:** duas setas no alto, no computador. Alt+← e Alt+→ fazem o mesmo.",
+    "**No celular Android:** as abas desceram para uma barra embaixo, com o nome de cada uma, e o nome do aplicativo aparece no alto.",
+    "**Jogos grátis no perfil:** passa a reconhecer também os da Epic, GOG, Steam, Xbox, Microsoft e Ubisoft, quando o Player's Vault informar.",
+    "**Medidas da foto e da capa:** ao editar o perfil, o app diz o tamanho certo para quem quer fazer a própria imagem. Fundo transparente agora é mantido.",
+    "**Guia do app:** o passo do perfil mostra o que há nele. Quem não tem conta vê o botão “Criar perfil”.",
+    "**Corrigido:** uma moldura aparecia no último botão clicado ao voltar para a janela.",
+    "5.41.0 2027-01-02",
     "**Jogos grátis no perfil:** o app agora conta também os que você pegou antes, sem marcar nada, quando a biblioteca do Player's Vault mostra que saíram de graça. Por enquanto, PlayStation e Amazon. Os que são seus para sempre e os que vieram com assinatura aparecem separados.",
     "5.40.0 2027-01-02",
     "**Perfil:** o seu perfil agora aparece aqui também, no canto do alto, com a mesma foto, capa e nome do Player's Vault. Mudou em um, muda no outro. Precisa do Player's Vault atualizado.",
@@ -110,13 +118,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.41.0.gz",
-    "tamanho": 1735032,
-    "sha256": "8e7ca6ce39129af926cea5466575ededf53b6d54cef9293e93b6160dcefb70c7"
+    "arquivo": "Quick_Save_Windows_5.42.0.gz",
+    "tamanho": 1740474,
+    "sha256": "5fccf43a717ac72b289cdfa2b17489e3776cf3b806969e09230bd298b83a5219"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.41.0.apk",
-    "tamanho": 1610468,
-    "sha256": "6585888b9e8a86e3f98b0762c2ba705f67f7bfaa40e0bb408719ac5d5648013d"
+    "arquivo": "Quick_Save_Android_5.42.0.apk",
+    "tamanho": 1614625,
+    "sha256": "8675bbd8fe11b89d352daec68ea5e54026b3bbafbed81eb4e651655d3cba65af"
   }
 }
