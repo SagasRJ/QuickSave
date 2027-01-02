@@ -1,8 +1,11 @@
 {
   "formato": 1,
-  "versao": "5.37.0",
+  "versao": "5.37.1",
   "data": "2027-01-02",
   "mudou": [
+    "**Ver no Player's Vault:** agora é um botão, com o ícone e as cores do Player's Vault.",
+    "**Botões:** dá para tocar enquanto os preços ainda estão carregando, como no “Sim, pôr na lista”. Antes, o toque podia se perder a cada loja que respondia.",
+    "5.37.0 2027-01-02",
     "**Você já tem:** na página do jogo, o botão “Ver no Player's Vault” abre esse jogo na sua biblioteca. No Windows, abre no programa, se ele estiver instalado; senão, no site.",
     "**Assinaturas:** na página do jogo e na lista de desejos, aparece a data em que ele sai da PS Plus ou do Game Pass. Precisa da conta ligada e do Player's Vault no computador.",
     "5.36.0 2027-01-02",
@@ -90,13 +93,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.37.0.gz",
-    "tamanho": 1636249,
-    "sha256": "25ece0c8f1b62cf3c22abef45041d03c973e472c13f12ab0f1b46dcaf7ff0e1e"
+    "arquivo": "Quick_Save_Windows_5.37.1.gz",
+    "tamanho": 1639113,
+    "sha256": "3c21910b92b0bbf0a43e44093bbad8e7282262f6821171b7ab8639619143125d"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.37.0.apk",
-    "tamanho": 1520632,
-    "sha256": "2a733a5db5204a2daa2e02e059d11958125491bd3aa590a5c0aaef161168457a"
+    "arquivo": "Quick_Save_Android_5.37.1.apk",
+    "tamanho": 1524728,
+    "sha256": "1ac32bf7ba18aa402568d48d73c0989cf9e7aab7d7ad57cb5613f10a86ef65a2"
   }
 }
