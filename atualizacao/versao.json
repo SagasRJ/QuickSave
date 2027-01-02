@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.35.2",
+  "versao": "5.35.3",
   "data": "2027-01-02",
   "mudou": [
+    "**Sua conta:** menos botões e nomes mais claros. Passe o mouse em cima para ver o que cada um faz; no celular, a explicação está em Mais opções.",
+    "5.35.2 2027-01-02",
     "**Sugestão de jogo:** não sugere mais os jogos que você já tem na biblioteca. Se você joga por uma assinatura, ela avisa.",
     "5.35.1 2027-01-02",
     "**Expansões:** ao procurar uma expansão que não é vendida sozinha, o app agora abre o jogo base e avisa. Antes, às vezes, só aparecia a trilha sonora.",
@@ -83,13 +85,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.35.2.gz",
-    "tamanho": 1632309,
-    "sha256": "4ae220cc22c79494bca81d8fb0625a72a5c79c42d907c096d140fdf06e23b2d9"
+    "arquivo": "Quick_Save_Windows_5.35.3.gz",
+    "tamanho": 1633233,
+    "sha256": "412b6a09c0b0e6e7a78e04787ff9a5d6e73e4de531b864939e84affcc0b3c995"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.35.2.apk",
+    "arquivo": "Quick_Save_Android_5.35.3.apk",
     "tamanho": 1520632,
-    "sha256": "6d0ce4c4f65e57c2a42afc58f2a5d88187562d4b6e3f98c2a0f65651d3f4d4c2"
+    "sha256": "558defd84cc7d6f6d7db4922aa3885062bf1c2f8885ddd0c19d32064bffb44b4"
   }
 }
