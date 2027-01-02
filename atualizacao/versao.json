@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.40.0",
+  "versao": "5.41.0",
   "data": "2027-01-02",
   "mudou": [
+    "**Jogos grátis no perfil:** o app agora conta também os que você pegou antes, sem marcar nada, quando a biblioteca do Player's Vault mostra que saíram de graça. Por enquanto, PlayStation e Amazon. Os que são seus para sempre e os que vieram com assinatura aparecem separados.",
+    "5.40.0 2027-01-02",
     "**Perfil:** o seu perfil agora aparece aqui também, no canto do alto, com a mesma foto, capa e nome do Player's Vault. Mudou em um, muda no outro. Precisa do Player's Vault atualizado.",
     "**No perfil, o que é do Quick Save:** o jogo que você mais quer, a lista de desejos, quanto você economizou nas compras marcadas com “Já comprei” e novos selos.",
     "**Jogos grátis:** botão “Já peguei”, para contar os que você resgatou.",
@@ -108,13 +110,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.40.0.gz",
-    "tamanho": 1733631,
-    "sha256": "7eca4050c0a3d8d42dc1a3339978e651dad548c7499c4ec98ed23687ec9f15e7"
+    "arquivo": "Quick_Save_Windows_5.41.0.gz",
+    "tamanho": 1735032,
+    "sha256": "8e7ca6ce39129af926cea5466575ededf53b6d54cef9293e93b6160dcefb70c7"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.40.0.apk",
+    "arquivo": "Quick_Save_Android_5.41.0.apk",
     "tamanho": 1610468,
-    "sha256": "0108bd0d107394cb2311f61450b4e88d12b0e875ce9a3d69289e2b9beffc7983"
+    "sha256": "6585888b9e8a86e3f98b0762c2ba705f67f7bfaa40e0bb408719ac5d5648013d"
   }
 }
