@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.32.0",
+  "versao": "5.33.0",
   "data": "2027-01-01",
   "mudou": [
+    "**Cupons à vista:** os 3 melhores cupons já aparecem na página do jogo, sem precisar abrir nada. Se houver mais, o botão Ver todos os cupons mostra o resto.",
+    "5.32.0 2027-01-01",
     "**Preço com cupom no topo:** quando um console parece o mais barato, mas o PC pode sair por menos com cupom, o alto da página avisa e leva até o cupom. Vale também para o preço XP e para o gift card de outro console.",
     "**Lista de plataformas no topo:** a linha do PC mostra o preço com cupom. No celular, os preços da lista não ficam mais gigantes em alguns visuais.",
     "5.31.1 2027-01-01",
@@ -68,13 +70,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.32.0.gz",
-    "tamanho": 1625092,
-    "sha256": "bf70a7ecef19ee6f8b1ff0f7cf40cf353915b8884375a1cc8b159b0dc0e96590"
+    "arquivo": "Quick_Save_Windows_5.33.0.gz",
+    "tamanho": 1625296,
+    "sha256": "91a53728bdbe2bc379fa639fff657b781c0c970bf11b0f27b1fd2193ad665b22"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.32.0.apk",
+    "arquivo": "Quick_Save_Android_5.33.0.apk",
     "tamanho": 1516536,
-    "sha256": "11510618cb8fd4cda64b335a02eb0cfdd7ad655823920d1d3bcb2422995ee41c"
+    "sha256": "fa439b41d211690e3e54f6edde22eb096a4b9b42ff339beb4f08f6e2274b0313"
   }
 }
