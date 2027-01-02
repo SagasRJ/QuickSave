@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.35.1",
+  "versao": "5.35.2",
   "data": "2027-01-02",
   "mudou": [
+    "**Sugestão de jogo:** não sugere mais os jogos que você já tem na biblioteca. Se você joga por uma assinatura, ela avisa.",
+    "5.35.1 2027-01-02",
     "**Expansões:** ao procurar uma expansão que não é vendida sozinha, o app agora abre o jogo base e avisa. Antes, às vezes, só aparecia a trilha sonora.",
     "**Humble Choice:** em Jogos grátis, os jogos deste pacote agora também avisam se você já tem ou já joga por assinatura, e o app diz quantos são.",
     "5.35.0 2027-01-02",
@@ -81,13 +83,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.35.1.gz",
-    "tamanho": 1632101,
-    "sha256": "3e16bcdafa0a1d88a915d47e81ce697836225512bfeb7db72c7b1fa001dc8d8b"
+    "arquivo": "Quick_Save_Windows_5.35.2.gz",
+    "tamanho": 1632309,
+    "sha256": "4ae220cc22c79494bca81d8fb0625a72a5c79c42d907c096d140fdf06e23b2d9"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.35.1.apk",
+    "arquivo": "Quick_Save_Android_5.35.2.apk",
     "tamanho": 1520632,
-    "sha256": "3b1c6647316337379369888a21b39fcb90892864e67d41ae8f017ff4715da11b"
+    "sha256": "6d0ce4c4f65e57c2a42afc58f2a5d88187562d4b6e3f98c2a0f65651d3f4d4c2"
   }
 }
