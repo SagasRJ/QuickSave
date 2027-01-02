@@ -1,8 +1,17 @@
 {
   "formato": 1,
-  "versao": "5.39.0",
+  "versao": "5.40.0",
   "data": "2027-01-02",
   "mudou": [
+    "**Perfil:** o seu perfil agora aparece aqui também, no canto do alto, com a mesma foto, capa e nome do Player's Vault. Mudou em um, muda no outro. Precisa do Player's Vault atualizado.",
+    "**No perfil, o que é do Quick Save:** o jogo que você mais quer, a lista de desejos, quanto você economizou nas compras marcadas com “Já comprei” e novos selos.",
+    "**Jogos grátis:** botão “Já peguei”, para contar os que você resgatou.",
+    "**Ajustes:** abrem numa janela por cima da tela, sem tirar você de onde estava.",
+    "**Mesmo lugar nos dois aplicativos:** a barra de busca, o perfil e a engrenagem ficam no mesmo ponto da tela ao trocar de um para o outro.",
+    "**Outra edição do mesmo jogo:** o app avisa qual versão você já tem. A sugestão só mostra outra edição quando ela é mais completa do que a sua.",
+    "**Mercado cinza por edição:** edições como Royal e Special agora mostram as lojas de keys que têm cada uma; antes muitas ficavam escondidas. Na Difmark, cada edição aparece com o próprio preço.",
+    "**Guia do app:** agora explica também a Vitrine e o perfil.",
+    "5.39.0 2027-01-02",
     "**Guia de início:** quem usa o Quick Save pela primeira vez vê para que serve cada botão. Quem já usa pode abrir o guia em Ajustes, no botão \"Rever o guia do app\".",
     "**Trocar de aplicativo:** no Windows, ao clicar em Player's Vault no alto da tela, ele aparece no mesmo lugar e tamanho, e o Quick Save some até você voltar. Precisa dos dois programas atualizados.",
     "**Cupons da GamersGate:** o QUANTOQUEVAICUSTAR, quando está valendo, fica sempre entre os que aparecem sem precisar abrir a lista.",
@@ -99,13 +108,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.39.0.gz",
-    "tamanho": 1649431,
-    "sha256": "41afd79342a23c20e58b49a3b3351f2f5ad1ee9cf04818c6438a48d4893f6cd2"
+    "arquivo": "Quick_Save_Windows_5.40.0.gz",
+    "tamanho": 1733631,
+    "sha256": "7eca4050c0a3d8d42dc1a3339978e651dad548c7499c4ec98ed23687ec9f15e7"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.39.0.apk",
-    "tamanho": 1528945,
-    "sha256": "7fcb9ab7d40e65cd24dce411f546b7cfb6573a4c906e4b6f9ceea91df64ee758"
+    "arquivo": "Quick_Save_Android_5.40.0.apk",
+    "tamanho": 1610468,
+    "sha256": "0108bd0d107394cb2311f61450b4e88d12b0e875ce9a3d69289e2b9beffc7983"
   }
 }
