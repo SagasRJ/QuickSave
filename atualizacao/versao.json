@@ -1,8 +1,10 @@
 {
   "formato": 1,
-  "versao": "5.34.0",
+  "versao": "5.34.1",
   "data": "2027-01-02",
   "mudou": [
+    "**Ajustes:** a procura por atualização agora é a primeira coisa da tela.",
+    "5.34.0 2027-01-02",
     "**Conferido há quanto tempo:** a página do jogo mostra quando o preço principal foi lido na loja. Se faz mais de uma hora, avisa que pode ter mudado.",
     "**Loja sem resposta:** quando uma loja não responde, o app mostra o último preço que viu nela, com a data.",
     "5.33.0 2027-01-01",
@@ -73,13 +75,13 @@
   ],
   "windows": {
     "base": 1,
-    "arquivo": "Quick_Save_Windows_5.34.0.gz",
-    "tamanho": 1627543,
-    "sha256": "977e252fbbf876f44bb59e001673d29c1e1c8e2f0e98cc2386757c7e7042c956"
+    "arquivo": "Quick_Save_Windows_5.34.1.gz",
+    "tamanho": 1627549,
+    "sha256": "2336b0f3b4c9f24a87c2951b9b3aa1d486688e9fc52265fcaa1343294ed2e46d"
   },
   "android": {
-    "arquivo": "Quick_Save_Android_5.34.0.apk",
+    "arquivo": "Quick_Save_Android_5.34.1.apk",
     "tamanho": 1516536,
-    "sha256": "8d5f4d1d96961178872e8f6bb21d92f79b668c2a188ba648df279921de2dfba0"
+    "sha256": "fe69d5e5fc395edbfce05cf758e5287107f9328d3d22dd693818ddec42e4eb21"
   }
 }
