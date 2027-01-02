@@ -45,4 +45,4 @@ A pasta `atualizacao` deste repositório é usada pelo próprio app, também par
 
 ## Sobre os preços
 
-Os preços são lidos na hora, direto das lojas e de sites públicos de comparação, e podem mudar. Confira sempre o valor e a região de ativação na loja antes de pagar. O Quick Save não vende jogos e não tem ligação com as lojas nem com os fabricantes dos consoles.
+Os preços são lidos direto das lojas e de sites públicos de comparação, e podem mudar. Confira sempre o valor e a região de ativação na loja antes de pagar. O Quick Save não vende jogos e não tem ligação com as lojas nem com os fabricantes dos consoles.
